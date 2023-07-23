@@ -1,5 +1,3 @@
-# Forbidden/Limited List
-
 The custom Forbidden/Limited list is based on the [official TCG's June 2023 F/L list](https://yugipedia.com/wiki/June_2023_Lists_(TCG)).
 
 Several changes were made to the list in order to reach a more friendly environment, where old and new decks can compete without a huge power difference.
