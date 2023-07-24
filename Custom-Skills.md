@@ -69,8 +69,8 @@ Cards that count as "Girsu" monsters:
 Decks that can make good use of this Skill:
 * [Mekk-Knight](https://yugipedia.com/wiki/Mekk-Knight): This Skill plays a similar role to [Girsu, the Orcust Mekk-Knight](https://yugipedia.com/wiki/Girsu,_the_Orcust_Mekk-Knight), allowing you to guarantee that the opponent controls a card to facilitate the summons of your Mekk-Knights by simply having 2 Spells/Traps of the theme.
 * [Orcust](https://yugipedia.com/wiki/Orcust): This Skill can be used to add a material for the Orcust Link Monsters, and then revive it during the End Phase to buff either Longirsu or Dingirsu.
-* [World Legacy](https://yugipedia.com/wiki/World_Legacy): 
-* [World Chalice](https://yugipedia.com/wiki/World_Chalice): This Skill is situational in this deck, but can be used to create tribute fodder for [World Legacy - "World Chalice"](https://yugipedia.com/wiki/World_Legacy_-_%22World_Chalice%22) in order to begin
+* [World Legacy](https://yugipedia.com/wiki/World_Legacy): This Skill can be used in order to create Galatea and use her as either material for a Link-1 or to pay the cost of [World Legacy Landmark](https://yugipedia.com/wiki/World_Legacy_Landmark). She also facilitates the summon of [Lib the World Key Blademaster](https://yugipedia.com/wiki/Lib_the_World_Key_Blademaster), as Galatea counts as a "World Legacy" monster in your GY.
+* [World Chalice](https://yugipedia.com/wiki/World_Chalice): This Skill is situational in this deck, but can be used to trade the ability to go into Link-4s and generic Link-3s for a turn for a Token that can be used as tribute fodder for [World Legacy - "World Chalice"](https://yugipedia.com/wiki/World_Legacy_-_%22World_Chalice%22) in order to  begin comboes.
 
 ***
 
@@ -78,6 +78,15 @@ Decks that can make good use of this Skill:
 
 ![Chaos Recall](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360002502.jpg)
 > During your End Phase, you can add 1 of your LIGHT or DARK banished monsters to your hand. This Skill can only be used once per turn, and twice per Duel.
+
+This Skill is useful in decks that consistently banish their own LIGHT and/or DARK monsters, serving as recovery for the following turns.
+
+Some decks that could benefit from this Skill:
+* [Thunder Dragon](https://yugipedia.com/wiki/Thunder_Dragon_(archetype))
+* [Chaos](https://yugipedia.com/wiki/Chaos)
+* [Kozmo](https://yugipedia.com/wiki/Kozmo)
+* [The Phantom Knights](https://yugipedia.com/wiki/The_Phantom_Knights)
+* [Skull Servant](https://yugipedia.com/wiki/Wight)
 
 ***
 
