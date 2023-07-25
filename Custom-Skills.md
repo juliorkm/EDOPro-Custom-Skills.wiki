@@ -102,6 +102,15 @@ Some decks that could benefit from this Skill:
 ![Ace Investor](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003509.jpg)
 > During your End Phase, you can gain LP equal to twice the amount of LP you paid this turn. This Skill can only be used once per Duel.
 
+Useful in decks that pay lots of LP during their own turns. The more LP you spend in a turn, the larger the reward during the End Phase, so effects that pay half of your LP can be advantageous if used in the beginning of the duel.
+
+Some decks that could benefit from this Skill:
+* [Vampire](https://yugipedia.com/wiki/Vampire), since most monsters pay LP to activate their effects
+* [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra_(series)), due to [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra)'s effect to pay all of your LP but the last 100
+* [Galaxy](https://yugipedia.com/wiki/Galaxy), due to [Numbers Last Hope](https://yugipedia.com/wiki/Numbers_Last_Hope) paying half your LP, [Galaxy Trance](https://yugipedia.com/wiki/Galaxy_Trance) paying 2000 LP and [Photon Hand](https://yugipedia.com/wiki/Photon_Hand) paying 1000 LP
+* [HERO](https://yugipedia.com/wiki/HERO), due to [A Hero Lives](https://yugipedia.com/wiki/A_Hero_Lives) paying half your LP and [Instant Contact](https://yugipedia.com/wiki/Instant_Contact) paying 1000 LP
+* [Ruin & Demise](https://yugipedia.com/wiki/Ruin_%26_Demise), due to both [Demise, King of Armageddon](https://yugipedia.com/wiki/Demise,_King_of_Armageddon) and [Demise, Supreme King of Armageddon](https://yugipedia.com/wiki/Demise,_Supreme_King_of_Armageddon) paying 2000 LP for their effects
+
 ***
 
 ## Blazing Rebirth
@@ -109,12 +118,55 @@ Some decks that could benefit from this Skill:
 ![Blazing Rebirth](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003510.jpg)
 > Special Summon in Defense Position 1 FIRE monster from your GY or face-up Extra Deck that was sent there by your card effect this turn, but its effects are negated. Then both players take damage equal to half its ATK. You cannot Special Summon monsters the turn you activate this Skill, except FIRE monsters. This Skill can only be used once per Duel.
 
+Only really useful in decks that are purely FIRE attribute. It synergizes particularly well with FIRE decks that can consistently send their own monsters to the GY or Extra Deck via their own card effects.
+
+FIRE decks that can send their own monsters to the GY/Extra Deck include:
+* [Igknight](https://yugipedia.com/wiki/Igknight), since most cards include an effect that destroys an "Igknight" card you control
+* [Metalfoes](https://yugipedia.com/wiki/Metalfoes), mostly through their Pendulum Effects that destroy cards you control OR through using your monsters as Fusion Material
+* [Fire King](https://yugipedia.com/wiki/Fire_King), since most cards are designed around destroying your own cards
+* [Laval](https://yugipedia.com/wiki/Laval), through cards like [Molten Conduction Field](https://yugipedia.com/wiki/Molten_Conduction_Field), [Laval Archer](https://yugipedia.com/wiki/Laval_Archer) and [Lavalval Salamander](https://yugipedia.com/wiki/Lavalval_Salamander)
+* [Springans](https://yugipedia.com/wiki/Springans), through cards like [Branded in High Spirits](https://yugipedia.com/wiki/Branded_in_High_Spirits), [Springans Merrymaker](https://yugipedia.com/wiki/Springans_Merrymaker) and [Springans Ship - Exblowrer](https://yugipedia.com/wiki/Springans_Ship_-_Exblowrer)
+
 ***
 
 ## Scions of the Ice Dragons
 
 ![Scions of the Ice Dragons](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003511.jpg)
 > Return 1 card from your hand to the bottom of your Deck, then Tribute 1 Level 6 or higher WATER monster you control. Special Summon 1 "Scion of Brionac Token" (Dragon/WATER/Level 2/ATK 600/DEF 600) and 1 "Scion of Gungnir Token" (Dragon/WATER/Level 3/ATK 800/DEF 800) and 1 "Scion of Trishula Token" (Dragon/Tuner/WATER/Level 4/ATK 1000/DEF 1000). While any of those Tokens is in the Monster Zone, you cannot Special Summon monsters from the Extra Deck, except Level 6 or higher WATER monsters with different original names than the Tributed monster. This Skill can only be used once per Duel.
+
+This Skill gives access to powerful WATER Synchro Monsters to any deck that can summon high level WATER monsters.
+
+Some decks that can easily fulfill this Skill's requirements:
+* [Icejade](https://yugipedia.com/wiki/Icejade), through their own high level Main Deck monsters
+* [Gishki](https://yugipedia.com/wiki/Gishki), through any of their Ritual Monsters
+* [Nekroz](https://yugipedia.com/wiki/Nekroz), through most of their Ritual Monsters
+* [Ursarctic](https://yugipedia.com/wiki/Ursarctic), through most of their Main Deck monsters
+* [Mermail](https://yugipedia.com/wiki/Mermail), through their Level 7 Main Deck monsters
+* [Ghoti](https://yugipedia.com/wiki/Ghoti), through their Synchro Monsters
+* Most [Synchro](https://yugipedia.com/wiki/Synchro_Monster) decks, as they have access to generic high level WATER Synchro Monsters
+* Any deck that can summon enough monsters for the Contact Fusion of [Trishula, the Dragon of Icy Imprisonment](https://yugipedia.com/wiki/Trishula,_the_Dragon_of_Icy_Imprisonment)
+
+Cards that can be summoned using the Scion Tokens as material:
+| Materials | Level | Card |
+| --- | --- | --- |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Arianpos, Serpent of the Ghoti](https://yugipedia.com/wiki/Arianpos,_Serpent_of_the_Ghoti) |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Brionac, Dragon of the Ice Barrier](https://yugipedia.com/wiki/Brionac,_Dragon_of_the_Ice_Barrier) |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Brionac, the Dragon of Icy Malevolence](https://yugipedia.com/wiki/Brionac,_the_Dragon_of_Icy_Malevolence) |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Coral Dragon](https://yugipedia.com/wiki/Coral_Dragon) |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Dewloren, Tiger King of the Ice Barrier](https://yugipedia.com/wiki/Dewloren,_Tiger_King_of_the_Ice_Barrier) |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Penguin Brave](https://yugipedia.com/wiki/Penguin_Brave) |
+| Scion of Trishula (4) + Scion of Brionac (2) | 6 | [White Aura Dolphin](https://yugipedia.com/wiki/White_Aura_Dolphin) |
+| Scion of Trishula (4) + Scion of Gungnir (3) | 7 | [Deep Sea Prima Donna](https://yugipedia.com/wiki/Deep_Sea_Prima_Donna) |
+| Scion of Trishula (4) + Scion of Gungnir (3) | 7 | [Gungnir, Dragon of the Ice Barrier](https://yugipedia.com/wiki/Gungnir,_Dragon_of_the_Ice_Barrier) |
+| Scion of Trishula (4) + Scion of Gungnir (3) | 7 | [Glacial Beast Iceberg Narwhal](https://yugipedia.com/wiki/Glacial_Beast_Iceberg_Narwhal) |
+| Scion of Trishula (4) + Scion of Gungnir (3) | 7 | [White Aura Monoceros](https://yugipedia.com/wiki/White_Aura_Monoceros) |
+| Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Navy Dragon Mech](https://yugipedia.com/wiki/Navy_Dragon_Mech) |
+| Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Ravenous Crocodragon Archethys](https://yugipedia.com/wiki/Ravenous_Crocodragon_Archethys) |
+| Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Trishula, Dragon of the Ice Barrier](https://yugipedia.com/wiki/Trishula,_Dragon_of_the_Ice_Barrier) |
+| Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Trishula, the Dragon of Icy Imprisonment](https://yugipedia.com/wiki/Trishula,_the_Dragon_of_Icy_Imprisonment) |
+
+**Note:** Banishing all 3 Scion Tokens for the Contact Fusion of Trishula, the Dragon of Icy Imprisonment will allow you to activate its effect, since all materials are originally Dragons.
+
 
 ***
 
