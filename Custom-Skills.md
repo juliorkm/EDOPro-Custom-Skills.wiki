@@ -142,7 +142,7 @@ Some decks that can easily fulfill this Skill's requirements:
 * [Nekroz](https://yugipedia.com/wiki/Nekroz), through most of their Ritual Monsters
 * [Ursarctic](https://yugipedia.com/wiki/Ursarctic), through most of their Main Deck monsters
 * [Mermail](https://yugipedia.com/wiki/Mermail), through their Level 7 Main Deck monsters
-* [Ghoti](https://yugipedia.com/wiki/Ghoti), through their Synchro Monsters
+* [Ghoti](https://yugipedia.com/wiki/Ghoti), through their Level 6 Main Deck monsters and their Synchro Monsters
 * Most [Synchro](https://yugipedia.com/wiki/Synchro_Monster) decks, as they have access to generic high level WATER Synchro Monsters
 * Any deck that can summon enough monsters for the Contact Fusion of [Trishula, the Dragon of Icy Imprisonment](https://yugipedia.com/wiki/Trishula,_the_Dragon_of_Icy_Imprisonment)
 
