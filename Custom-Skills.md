@@ -14,6 +14,7 @@ Useful for any deck, but especially strong in decks that can put multiple monste
 
 Some decks that could benefit from this:
 * [Fur Hire](https://yugipedia.com/wiki/Fur_Hire)
+* [Krawler](https://yugipedia.com/wiki/Krawler)
 * [Blackwing](https://yugipedia.com/wiki/Blackwing)
 * [Watt](https://yugipedia.com/wiki/Watt)
 
@@ -70,7 +71,7 @@ Decks that can make good use of this Skill:
 * [Mekk-Knight](https://yugipedia.com/wiki/Mekk-Knight): This Skill plays a similar role to [Girsu, the Orcust Mekk-Knight](https://yugipedia.com/wiki/Girsu,_the_Orcust_Mekk-Knight), allowing you to guarantee that the opponent controls a card to facilitate the summons of your Mekk-Knights by simply having 2 Spells/Traps of the theme.
 * [Orcust](https://yugipedia.com/wiki/Orcust): This Skill can be used to add a material for the Orcust Link Monsters, and then revive it during the End Phase to buff either Longirsu or Dingirsu.
 * [World Legacy](https://yugipedia.com/wiki/World_Legacy): This Skill can be used in order to create Galatea and use her as either material for a Link-1 or to pay the cost of [World Legacy Landmark](https://yugipedia.com/wiki/World_Legacy_Landmark). She also facilitates the summon of [Lib the World Key Blademaster](https://yugipedia.com/wiki/Lib_the_World_Key_Blademaster), as Galatea counts as a "World Legacy" monster in your GY.
-* [World Chalice](https://yugipedia.com/wiki/World_Chalice): This Skill is situational in this deck, but can be used to trade the ability to go into Link-4s and generic Link-3s for a turn for a Token that can be used as tribute fodder for [World Legacy - "World Chalice"](https://yugipedia.com/wiki/World_Legacy_-_%22World_Chalice%22) in order to  begin comboes.
+* [World Chalice](https://yugipedia.com/wiki/World_Chalice): This Skill is situational in this deck, but can be used to trade the ability to go into Link-4s and generic Link-3s for a turn in exchange for a Token that can be used as tribute fodder for [World Legacy - "World Chalice"](https://yugipedia.com/wiki/World_Legacy_-_%22World_Chalice%22) in order to begin comboes.
 
 ***
 
@@ -165,7 +166,7 @@ Cards that can be summoned using the Scion Tokens as material:
 | Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Trishula, Dragon of the Ice Barrier](https://yugipedia.com/wiki/Trishula,_Dragon_of_the_Ice_Barrier) |
 | Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Trishula, the Dragon of Icy Imprisonment](https://yugipedia.com/wiki/Trishula,_the_Dragon_of_Icy_Imprisonment) |
 
-**Note:** Banishing all 3 Scion Tokens for the Contact Fusion of Trishula, the Dragon of Icy Imprisonment will allow you to activate its effect, since all materials are originally Dragons.
+**Hint:** Banishing all 3 Scion Tokens for the Contact Fusion of Trishula, the Dragon of Icy Imprisonment will allow you to activate its effect, since all materials are originally Dragons.
 
 
 ***
@@ -185,9 +186,37 @@ Cards that can be summoned using the Scion Tokens as material:
 ● 3+: This card gains 300 ATK/DEF for each EARTH monster you control.  
 ● 5+: This card can make up to 2 attacks on monsters during each Battle Phase.
 
+Useful for any deck that has an EARTH boss monster that could benefit from piercing battle damage, but especially powerful in decks that can summon multiple EARTH monsters.
+
+Some decks that can easily summon multiple EARTH monsters:
+* [Krawler](https://yugipedia.com/wiki/Krawler)
+* [Karakuri](https://yugipedia.com/wiki/Karakuri)
+* [Madolche](https://yugipedia.com/wiki/Madolche)
+* [Superheavy Samurai](https://yugipedia.com/wiki/Superheavy_Samurai)
+* [Gouki](https://yugipedia.com/wiki/Gouki)
+* [Megalith](https://yugipedia.com/wiki/Megalith)
+
+**Hint:** You can use cards like [Super Hippo Carnival](https://yugipedia.com/wiki/Super_Hippo_Carnival) or [Scapegoat](https://yugipedia.com/wiki/Scapegoat) to easily max out on the number of EARTH monsters you control.
+
 ***
 
 ## Little Guys Stick Together
 
 ![Little Guys Stick Together](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360005512.jpg)
 > You can pay 2000 LP to activate this Skill. Until the end of the next turn, while all face-up monsters you control are Level/Rank 3 or lower, they gain DEF equal to the highest ATK among monsters you control, also they are changed to Defense Position at the end of each Battle Phase. This Skill can only be used once per turn.
+
+This Skill is aimed at decks that focus on low Level/Rank monsters, without playing Link Monsters. This protects your weaker monsters from being destroyed by most battles, and protects from specific board wipes like [Scar-Red Dragon Archfiend](https://yugipedia.com/wiki/Scar-Red_Dragon_Archfiend), [White Aura Whale](https://yugipedia.com/wiki/White_Aura_Whale), [Dogmatika Nexus](https://yugipedia.com/wiki/Dogmatika_Nexus) and [Lightning Storm](https://yugipedia.com/wiki/Lightning_Storm).
+
+A big weakness of this Skill is that it can be disabled by the opponent if they give you a Level 4 or higher monster, such as a [Kaiju](https://yugipedia.com/wiki/Kaiju), [Lava Golem](https://yugipedia.com/wiki/Lava_Golem) or something traded via [Geonator Transverser](https://yugipedia.com/wiki/Geonator_Transverser).
+
+Some decks that can fulfill this Skill's requirements:
+* [Frog](https://yugipedia.com/wiki/Frog)
+* [Lyrilusc](https://yugipedia.com/wiki/Lyrilusc)
+* [Relinquished](https://yugipedia.com/wiki/Relinquished_(archetype))
+* [Paleozoic](https://yugipedia.com/wiki/Paleozoic), as long as you don't control [Paleozoic Cambroraster](https://yugipedia.com/wiki/Paleozoic_Cambroraster)
+* [Melffy](https://yugipedia.com/wiki/Melffy), as long as you don't control a Synchro Monster
+* [Skull Servant](https://yugipedia.com/wiki/Wight), as long as you don't control Link or Synchro Monsters
+* [Ghostrick](https://yugipedia.com/wiki/Ghostrick), as long as you don't control [Ghostrick Angel of Mischief](https://yugipedia.com/wiki/Ghostrick_Angel_of_Mischief) or [Ghostrick Festival](https://yugipedia.com/wiki/Ghostrick_Festival)
+* [Burning Abyss](https://yugipedia.com/wiki/Burning_Abyss), as long as you don't control [Beatrice, Lady of the Eternal](https://yugipedia.com/wiki/Beatrice,_Lady_of_the_Eternal) or a Link Monster
+
+**Hint:** If you control multiple Rank 4+ monsters, you can use them to Xyz Summon [Number F0: Utopic Future](https://yugipedia.com/wiki/Number_F0:_Utopic_Future), which counts as a Rank 1.
