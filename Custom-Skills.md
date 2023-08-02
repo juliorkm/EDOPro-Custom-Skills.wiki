@@ -91,13 +91,6 @@ Some decks that could benefit from this Skill:
 
 ***
 
-## Breath of the Stormwinds
-
-![Breath of the Stormwinds](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360002506.jpg)
-> Return Spells/Traps your opponent controls to the hand, up to the number of WIND monsters you control, then, for the rest of this turn, all WIND monsters you control gain 100 ATK for each card returned. This Skill can only be used once per Duel.
-
-***
-
 ## Ace Investor
 
 ![Ace Investor](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003509.jpg)
@@ -176,6 +169,15 @@ Cards that can be summoned using the Scion Tokens as material:
 ![Vanilla Flavored Fusion](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360004501.jpg)
 > Return 1 card from your hand to the bottom of your Deck, then return 2 monsters with the same Type to the bottom of your Deck in any order, from among the monsters in your GY and/or your face-up banished cards. Then, Special Summon 1 Level 10 or lower non-Effect Fusion Monster with the same Type as those monsters from your Extra Deck to the Extra Monster Zone, but it cannot attack this turn. (This will be treated as a Fusion Summon.) This Skill can only be used once per Duel.
 
+Useful both for recycling important monsters and for gaining a "free" monster on the field. Some of the Fusions that can be summoned are Tuners, facilitating Synchro Summons. The summoned monster can be either used as Synchro/Xyz/Link material or as a stepping stone for bigger Fusions such as [Starving Venom Predapower Fusion Dragon](https://yugipedia.com/wiki/Starving_Venom_Predapower_Fusion_Dragon).
+
+Some decks that can find use for this Skill:
+* [Thunder Dragon](https://yugipedia.com/wiki/Thunder_Dragon_(archetype)), gaining access to [Twin-Headed Thunder Dragon](https://yugipedia.com/wiki/Twin-Headed_Thunder_Dragon), which can be used as a stepping stone for [Thunder Dragon Titan](https://yugipedia.com/wiki/Thunder_Dragon_Titan)
+* [Vehicroid](https://yugipedia.com/wiki/Vehicroid), gaining very easy access to [Steam Gyroid](https://yugipedia.com/wiki/Steam_Gyroid), which can be used as a stepping stone for [Super Vehicroid - Mobile Base](https://yugipedia.com/wiki/Super_Vehicroid_-_Mobile_Base)
+* [Zombie](https://yugipedia.com/wiki/Zombie) decks, who can recycle cards like [Mezuki](https://yugipedia.com/wiki/Mezuki) while also gaining access to either the Level 5 Tuner [Sea Monster of Theseus](https://yugipedia.com/wiki/Sea_Monster_of_Theseus), the Level 3 non-Tuner [Zombie Warrior](https://yugipedia.com/wiki/Zombie_Warrior) or the Level 6 non-Tuner [Great Mammoth of Goldfine](https://yugipedia.com/wiki/Great_Mammoth_of_Goldfine)
+* [Dragon](https://yugipedia.com/wiki/Dragon) decks, who can summon [Meteor Black Dragon](https://yugipedia.com/wiki/Meteor_Black_Dragon), a 3500 ATK beatstick that can later be revived by [Return of the Dragon Lords](https://yugipedia.com/wiki/Return_of_the_Dragon_Lords)
+* [Beast](https://yugipedia.com/wiki/Beast) decks, who can summon [Master of Oz](https://yugipedia.com/wiki/Master_of_Oz), a 4200 ATK beatstick that can later be revived by [Ayers Rock Sunrise](https://yugipedia.com/wiki/Ayers_Rock_Sunrise)
+
 ***
 
 ## Overload
@@ -220,3 +222,19 @@ Some decks that can fulfill this Skill's requirements:
 * [Burning Abyss](https://yugipedia.com/wiki/Burning_Abyss), as long as you don't control [Beatrice, Lady of the Eternal](https://yugipedia.com/wiki/Beatrice,_Lady_of_the_Eternal) or a Link Monster
 
 **Hint:** If you control multiple Rank 4+ monsters, you can use them to Xyz Summon [Number F0: Utopic Future](https://yugipedia.com/wiki/Number_F0:_Utopic_Future), which counts as a Rank 1.
+
+***
+
+## Breath of the Stormwinds
+
+![Breath of the Stormwinds](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360007506.jpg)
+> If you control 2 or more WIND monsters, return Spells/Traps from the field to the hand, up to the number of WIND monsters you control, then, for the rest of this turn, all monsters your opponent controls lose 200 ATK/DEF for each card returned. This Skill can only be used once per Duel.
+
+This Skill is aimed at WIND-centric decks, or decks with a particularly high number of WIND monsters. Particularly strong against decks with lots of Spells/Traps, especially since the Skill can't be responded to. Also strong in decks that have Spells/Traps that benefit from being bounced back to the hand, such as [Fire Formation - Tenki](https://yugipedia.com/wiki/Fire_Formation_-_Tenki) or [Fiendish Chain](https://yugipedia.com/wiki/Fiendish_Chain).
+
+Some decks that can easily summon multiple WIND monsters:
+* [Harpie](https://yugipedia.com/wiki/Harpie)
+* [Battlewasp](https://yugipedia.com/wiki/Battlewasp)
+* [Speedroid](https://yugipedia.com/wiki/Speedroid)
+* [Lyrilusc](https://yugipedia.com/wiki/Lyrilusc)
+* [Yosenju](https://yugipedia.com/wiki/Yosenju)
