@@ -9,3 +9,5 @@ If you want to know more about our custom Characters, go to the [Characters](htt
 If you want to know more about each Skill, as well as tips on how to use them, go to the [Custom Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills) section.
 
 Finally, if you want to check our custom Ban List, go to the [Forbidden Limited List](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Forbidden-Limited-List) section.
+
+**PS:** Currently, these Skills only work when playing Offline, either against bots or in LAN. If you wish to play with friends over the internet, we recommend that you all install them individually and use a virtual LAN software such as [ZeroTier](https://www.zerotier.com/) to connect to each other.
