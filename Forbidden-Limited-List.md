@@ -89,6 +89,8 @@ Several changes were made to the list in order to reach a more friendly environm
 | Spell | Lightning Storm | Semi-Limited | Forbidden |
 | Spell | Harpie's Feather Duster | Limited | Forbidden |
 | Spell | Dark Hole | Unlimited | Limited |
+| Trap | Evenly Matched | Unlimited | Forbidden |
+| Trap | Witch's Strike | Unlimited | Forbidden |
 
 ## Generic Negations/Interactions
 
@@ -142,6 +144,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Trap | Eradicator Epidemic Virus | Unlimited | Forbidden |
 | Trap | Gravity Collapse | Unlimited | Forbidden |
 | Trap | Harpie's Feather Storm | Unlimited | Forbidden |
+| Trap | Pendulum Area | Unlimited | Forbidden |
 | Trap | Simul Archfiends | Unlimited | Forbidden |
 
 ## Archetype Specific
@@ -184,6 +187,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Darklord | Monster/Fusion | The First Darklord | Unlimited | Forbidden |
 | Dinosaur | Monster/Effect | Ultimate Conductor Tyranno | Unlimited | Forbidden |
 | Dogmatika | Monster/Ritual | Dogmatika Alba Zoa | Unlimited | Forbidden |
+| Drytron | Spell | Drytron Nova | Unlimited | Forbidden |
 | Eldlich | Trap | Eldlixir of Scarlet Sanguine | Unlimited | Limited |
 | Endymion | Monster/Effect | Endymion, the Mighty Master of Magic | Unlimited | Forbidden |
 | Fleur | Monster/Synchro | Baronne de Fleur | Unlimited | Forbidden |
@@ -195,6 +199,8 @@ Several changes were made to the list in order to reach a more friendly environm
 | Galaxy | Monster/Xyz | Number 62: Galaxy-Eyes Prime Photon Dragon | Unlimited | Forbidden |
 | Generaider | Monster/Xyz | Laevatein, Generaider Boss of Shadows | Unlimited | Forbidden |
 | Ghoti | Monster/Synchro | Ghoti of the Deep Beyond | Unlimited | Forbidden |
+| Gravekeeper's | Spell | Necrovalley | Unlimited | Forbidden |
+| Harpie | Trap | Harpie's Feather Storm | Unlimited | Forbidden |
 | HERO | Monster/Effect | Destiny HERO - Plasma | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Destiny HERO - Destroyer Phoenix Enforcer | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Elemental HERO Shining Neos Wingman | Unlimited | Forbidden |
@@ -208,9 +214,11 @@ Several changes were made to the list in order to reach a more friendly environm
 | Ishizu | Monster/Effect | Kelbek the Ancient Vanguard | Limited | Forbidden |
 | Ishizu | Monster/Effect | Keldo the Sacred Protector | Limited | Forbidden |
 | Ishizu | Monster/Effect | Mudora the Sword Oracle | Limited | Forbidden |
+| Kaiju | Spell | Interrupted Kaiju Slumber | Unlimited | Forbidden |
 | Kashtira | Monster/Effect | Kashtira Fenrir | Unlimited | Forbidden |
 | Kashtira | Monster/Xyz | Kashtira Shangri-Ira | Unlimited | Forbidden |
 | Knightmare | Monster/Link | Knightmare Gryphon | Unlimited | Forbidden |
+| Labrynth | Trap | Welcome Labrynth | Unlimited | Forbidden |
 | lswarm | Monster/Xyz | Evilswarm Exciton Knight | Unlimited | Forbidden |
 | Lyrilusc | Spell | Lyrilusc - Bird Call | Unlimited | Limited |
 | Machina | Monster/Effect | Machina Citadel | Unlimited | Forbidden |
@@ -222,11 +230,15 @@ Several changes were made to the list in order to reach a more friendly environm
 | Mekk-Knight / Crusadia | Monster/Link | Mekk-Knight Crusadia Avramax | Unlimited | Forbidden |
 | Mekk-Knight | Spell | World Legacy Scars | Unlimited | Forbidden |
 | Monarch | Monster/Effect | Zaborg the Mega Monarch | Unlimited | Forbidden |
+| Monarch | Spell | Domain of the True Monarchs | Unlimited | Forbidden |
+| Monarch | Trap | The Monarchs Erupt | Unlimited | Forbidden |
 | Mythical Beast | Monster/Effect | Mythical Beast Jackal King | Unlimited | Forbidden |
 | Naturia | Monster/Fusion | Naturia Exterio | Unlimited | Forbidden |
 | Naturia | Monster/Synchro | Naturia Beast | Unlimited | Forbidden |
 | Noble Knight | Monster/Link | Isolde, Two Tales of the Noble Knights | Unlimited | Forbidden |
+| Numeron | Spell | Numeron Calling | Unlimited | Forbidden |
 | Odd-Eyes | Monster/Fusion | Odd-Eyes Vortex Dragon | Unlimited | Forbidden |
+| Orcust | Spell | Orcustrated Babel | Unlimited | Forbidden |
 | P.U.N.K. | Monster/Effect | Noh-P.U.N.K. Foxy Tune | Unlimited | Forbidden |
 | Plunder Patroll | Monster/Link | Blackbeard, the Plunder Patroll Captain | Unlimited | Forbidden |
 | Predaplant | Monster/Fusion | Predaplant Dragostapelia | Unlimited | Forbidden |
@@ -242,7 +254,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Scrap | Monster/Link | Scrap Wyvern | Unlimited | Forbidden |
 | Shaddoll | Monster/Fusion | El Shaddoll Winda | Unlimited | Forbidden |
 | Sky Striker | Spell | Sky Striker Mecha Modules - Multirole | Unlimited | Forbidden |
-| Sky Striker | Spell | Sky Striker Mobilize - Engage! | Unlimited | Forbidden |
+| Sky Striker | Spell | Sky Striker Mobilize - Engage! | Semi-Limited | Forbidden |
 | Speedroid | Monster/Synchro | Hi-Speedroid Kitedrake | Unlimited | Forbidden |
 | Spright | Monster/Effect | Spright Blue | Unlimited | Limited |
 | Spright | Monster/Effect | Spright Jet | Unlimited | Limited |
@@ -261,6 +273,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Therion | Monster/Effect | Therion "King" Regulus | Unlimited | Forbidden |
 | Train | Monster/Xyz | Superdreadnought Rail Cannon Juggernaut Liebe | Unlimited | Forbidden |
 | Traptrix | Monster/Link | Traptrix Sera | Unlimited | Forbidden |
+| Tri-Brigade | Trap | Tri-Brigade Revolt | Unlimited | Forbidden |
 | Umi | Monster/Effect | Ocean Dragon Lord - Kairyu-Shin | Unlimited | Forbidden |
 | Unchained | Monster/Effect | Unchained Soul of Sharvara | Unlimited | Limited |
 | Unchained | Monster/Effect | Unchained Twins - Sarama | Unlimited | Limited |
@@ -280,4 +293,5 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Xyz | Number 89: Diablosis the Mind Hacker | Unlimited | Forbidden |
 | Monster/Xyz | Number 100: Numeron Dragon | Unlimited | Forbidden |
 | Monster/Link | Update Jammer | Unlimited | Forbidden |
+| Spell | Ultimate Slayer | Unlimited | Forbidden |
 
