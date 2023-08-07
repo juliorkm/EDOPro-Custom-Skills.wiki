@@ -34,6 +34,18 @@ Some cards that can work as good targets for this Skill:
 * [Barian's Chaos Draw](https://yugipedia.com/wiki/Barian's_Chaos_Draw)
 * [Shining Draw](https://yugipedia.com/wiki/Shining_Draw)
 
+## Card Recycler
+![Card Recycler](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000013.jpg)
+> Can only be used turn 3 and onward. During your Draw Phase, you can reveal 1 card in your hand and place it on the bottom of your Deck, then draw 1 card. This Skill can only be used once per turn, and twice per Duel.
+
+This Skill is useful for fixing hands by swapping an undesirable card for a new draw. It's especially useful in decks that play cards that require a specific card to be in the Deck, instead of in your hand. Since it can't be used in the first 2 turns of the duel, you can't rely on it for fixing your starting hand, but you can use it to swap an undesirable search in a previous turn for a draw.
+
+Some engines that can benefit from this Skill:
+* Predaplant engine, since drawing [Predaplant Darlingtonia Cobra](https://yugipedia.com/wiki/Predaplant_Darlingtonia_Cobra) disables [Predaplant Ophrys Scorpio](https://yugipedia.com/wiki/Predaplant_Ophrys_Scorpio)'s effect to summon Cobra from Deck.
+* Assault Mode engine, since drawing [Assault Mode Activate](https://yugipedia.com/wiki/Assault_Mode_Activate) will stop you from using [Assault Beast](https://yugipedia.com/wiki/Assault_Beast)'s effect to discard itself, making it harder to use [Psi-Reflector](https://yugipedia.com/wiki/Psi-Reflector)'s effect to revive it.
+* [Genex Undine](https://yugipedia.com/wiki/Genex_Undine), since drawing [Genex Controller](https://yugipedia.com/wiki/Genex_Controller) stops you from using Undine's effect to send a WATER monster from Deck to GY.
+* Cards that search a specific card, such as [Salamangreat Balelynx](https://yugipedia.com/wiki/Salamangreat_Balelynx) searching [Salamangreat Sanctuary](https://yugipedia.com/wiki/Salamangreat_Sanctuary) or [Scareclaw Light-Heart](https://yugipedia.com/wiki/Scareclaw_Light-Heart) searching [Primitive Planet Reichphobia](https://yugipedia.com/wiki/Primitive_Planet_Reichphobia), since you can return those cards to the Deck in the following turn to draw a card, as you'll likely be able to search them again anyway.
+
 ***
 
 # Specific Skills
