@@ -81,6 +81,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Xyz | Divine Arsenal AA-ZEUS - Sky Thunder | Unlimited | Forbidden |
 | Monster/Xyz | Evilswarm Exciton Knight | Unlimited | Forbidden |
 | Monster/Link | Topologic Bomber Dragon | Unlimited | Forbidden |
+| Monster/Link | Topologic Trisbaena | Unlimited | Forbidden |
 | Monster/Link | Topologic Zeroboros | Unlimited | Forbidden |
 | Spell | Interrupted Kaiju Slumber | Unlimited | Forbidden |
 | Spell | Raigeki | Unlimited | Forbidden |
@@ -107,6 +108,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Synchro | Crystal Wing Synchro Dragon | Unlimited | Forbidden |
 | Monster/Synchro | Herald of the Arc Light | Unlimited | Forbidden |
 | Monster/Synchro | Naturia Beast | Unlimited | Forbidden |
+| Monster/Synchro | Red Supernova Dragon | Unlimited | Forbidden |
 | Monster/Synchro | Shooting Majestic Star Dragon | Unlimited | Forbidden |
 | Monster/Xyz | Bahamut Shark | Unlimited | Forbidden |
 | Monster/Xyz | Cyber Dragon Infinity | Unlimited | Forbidden |
@@ -146,11 +148,16 @@ Several changes were made to the list in order to reach a more friendly environm
 
 | Archetype/Series | Card type | Card | TCG status | Custom status |
 |---|---|---|---|---|
+| @Ignister | Monster/Link | The Arrival Cyberse @Ignister | Unlimited | Forbidden |
 | ABC | Monster/Fusion | ABC-Dragon Buster | Unlimited | Limited |
 | Adamancipator | Monster/Effect | Adamancipator Researcher | Unlimited | Limited |
+| Adventurer | Spell | Rite of Aramesir | Unlimited | Forbidden |
 | Altergeist | Monster/Effect | Altergeist Multifaker | Unlimited | Forbidden |
 | Altergeist | Trap | Altergeist Protocol | Unlimited | Limited |
 | Ancient Gear | Monster/Fusion | Chaos Ancient Gear Giant | Unlimited | Forbidden |
+| Aroma | Monster/Link | Aromaseraphy Jasmine | Unlimited | Forbidden |
+| Beetrooper | Monster/Link | Giant Beetrooper Invincible Atlas | Unlimited | Forbidden |
+| Blackwing | Monster/Synchro | Blackwing Full Armor Master | Unlimited | Forbidden |
 | Blue-Eyes | Monster/Ritual | Blue-Eyes Chaos MAX Dragon | Unlimited | Forbidden |
 | Borrel | Monster/Synchro | Borreload Savage Dragon | Unlimited | Forbidden |
 | Borrel | Monster/Link | Borrelend Dragon | Unlimited | Forbidden |
@@ -162,6 +169,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Bystial | Monster/Effect | The Bystial Lubellion | Unlimited | Forbidden |
 | Bystial | Monster/Effect | Bystial Baldrake | Unlimited | Limited |
 | Bystial | Monster/Effect | Bystial Druiswurm | Unlimited | Limited |
+| Code Talker | Monster/Link | Accesscode Talker | Unlimited | Forbidden |
 | Cyber Dragon | Monster/Xyz | Cyber Dragon Infinity | Unlimited | Forbidden |
 | Cyberdark | Monster/Fusion | Cyberdark End Dragon | Unlimited | Forbidden |
 | D/D | Monster/Xyz | D/D/D Duo-Dawn King Kali Yuga | Unlimited | Forbidden |
@@ -173,6 +181,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Dark Magician / Red-Eyes | Monster/Fusion | Red-Eyes Dark Dragoon | Unlimited | Forbidden |
 | Dark World | Monster/Fusion | Colorless, Chaos King of Dark World | Unlimited | Forbidden |
 | Dark World | Monster/Fusion | Grapha, Dragon Overlord of Dark World | Unlimited | Forbidden |
+| Darklord | Monster/Fusion | The First Darklord | Unlimited | Forbidden |
 | Dinosaur | Monster/Effect | Ultimate Conductor Tyranno | Unlimited | Forbidden |
 | Dogmatika | Monster/Ritual | Dogmatika Alba Zoa | Unlimited | Forbidden |
 | Eldlich | Trap | Eldlixir of Scarlet Sanguine | Unlimited | Limited |
@@ -185,12 +194,14 @@ Several changes were made to the list in order to reach a more friendly environm
 | Galaxy | Monster/Xyz | Number 38: Hope Harbinger Dragon Titanic Galaxy | Unlimited | Forbidden |
 | Galaxy | Monster/Xyz | Number 62: Galaxy-Eyes Prime Photon Dragon | Unlimited | Forbidden |
 | Generaider | Monster/Xyz | Laevatein, Generaider Boss of Shadows | Unlimited | Forbidden |
+| Ghoti | Monster/Synchro | Ghoti of the Deep Beyond | Unlimited | Forbidden |
 | HERO | Monster/Effect | Destiny HERO - Plasma | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Destiny HERO - Destroyer Phoenix Enforcer | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Elemental HERO Shining Neos Wingman | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Evil HERO Malicious Bane | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Masked HERO Dark Law | Unlimited | Forbidden |
 | HERO | Monster/Fusion | Rainbow Neos | Unlimited | Forbidden |
+| Hieratic | Monster/Link | Hieratic Seal of the Heavenly Spheres | Unlimited | Forbidden |
 | Invoked | Monster/Fusion | Invoked Caliga | Unlimited | Forbidden |
 | Invoked | Monster/Fusion | Invoked Mechaba | Unlimited | Forbidden |
 | Ishizu | Monster/Effect | Agido the Ancient Sentinel | Limited | Forbidden |
@@ -199,9 +210,12 @@ Several changes were made to the list in order to reach a more friendly environm
 | Ishizu | Monster/Effect | Mudora the Sword Oracle | Limited | Forbidden |
 | Kashtira | Monster/Effect | Kashtira Fenrir | Unlimited | Forbidden |
 | Kashtira | Monster/Xyz | Kashtira Shangri-Ira | Unlimited | Forbidden |
+| Knightmare | Monster/Link | Knightmare Gryphon | Unlimited | Forbidden |
+| lswarm | Monster/Xyz | Evilswarm Exciton Knight | Unlimited | Forbidden |
 | Lyrilusc | Spell | Lyrilusc - Bird Call | Unlimited | Limited |
 | Machina | Monster/Effect | Machina Citadel | Unlimited | Forbidden |
 | Madolche | Monster/Xyz | Madolche Queen Tiramisu | Unlimited | Forbidden |
+| Marincess | Monster/Link | Marincess Crystal Heart | Unlimited | Forbidden |
 | Mathmech | Monster/Effect | Mathmech Circular | Limited | Forbidden |
 | Mathmech | Monster/Synchro | Geomathmech Final Sigma | Limited | Forbidden |
 | Mekk-Knight | Monster/Effect | Mekk-Knight Indigo Eclipse | Unlimited | Forbidden |
@@ -211,17 +225,25 @@ Several changes were made to the list in order to reach a more friendly environm
 | Mythical Beast | Monster/Effect | Mythical Beast Jackal King | Unlimited | Forbidden |
 | Naturia | Monster/Fusion | Naturia Exterio | Unlimited | Forbidden |
 | Naturia | Monster/Synchro | Naturia Beast | Unlimited | Forbidden |
+| Noble Knight | Monster/Link | Isolde, Two Tales of the Noble Knights | Unlimited | Forbidden |
 | Odd-Eyes | Monster/Fusion | Odd-Eyes Vortex Dragon | Unlimited | Forbidden |
 | P.U.N.K. | Monster/Effect | Noh-P.U.N.K. Foxy Tune | Unlimited | Forbidden |
+| Plunder Patroll | Monster/Link | Blackbeard, the Plunder Patroll Captain | Unlimited | Forbidden |
 | Predaplant | Monster/Fusion | Predaplant Dragostapelia | Unlimited | Forbidden |
 | PSY-Frame | Monster/Effect | PSY-Framegear Delta | Unlimited | Semi-Limited |
 | Purrely | Spell | Purrely Sleepy Memory | Unlimited | Limited |
+| Raidraptor | Monster/Xyz | Raidraptor - Ultimate Falcon | Unlimited | Forbidden |
+| Rikka | Spell | Rikka Konkon | Unlimited | Forbidden |
 | Rokket | Spell | Quick Launch | Unlimited | Limited |
+| Runick | Spell | Runick Fountain | Unlimited | Forbidden |
 | Salamangreat | Monster/Fusion | Salamangreat Violet Chimera | Unlimited | Forbidden |
 | Salamangreat | Monster/Xyz | Salamangreat Miragestallio | Unlimited | Forbidden |
 | Salamangreat | Spell | Salamangreat Circle | Unlimited | Limited |
 | Scrap | Monster/Link | Scrap Wyvern | Unlimited | Forbidden |
 | Shaddoll | Monster/Fusion | El Shaddoll Winda | Unlimited | Forbidden |
+| Sky Striker | Spell | Sky Striker Mecha Modules - Multirole | Unlimited | Forbidden |
+| Sky Striker | Spell | Sky Striker Mobilize - Engage! | Unlimited | Forbidden |
+| Speedroid | Monster/Synchro | Hi-Speedroid Kitedrake | Unlimited | Forbidden |
 | Spright | Monster/Effect | Spright Blue | Unlimited | Limited |
 | Spright | Monster/Effect | Spright Jet | Unlimited | Limited |
 | Spright | Monster/Xyz | Gigantic Spright | Unlimited | Forbidden |
@@ -230,12 +252,15 @@ Several changes were made to the list in order to reach a more friendly environm
 | Stardust | Monster/Synchro | Satellite Warrior | Unlimited | Forbidden |
 | Stardust | Monster/Synchro | Shooting Majestic Star Dragon | Unlimited | Forbidden |
 | Superheavy Samurai | Monster/Effect | Superheavy Samurai Prodigy Wakaushi | Unlimited | Forbidden |
+| Supreme King | Monster/Fusion | Supreme King Z-ARC | Unlimited | Forbidden |
+| Supreme King | Monster/Synchro | Supreme King Dragon Clear Wing | Unlimited | Forbidden |
 | Swordsoul | Monster/Effect | Swordsoul of Mo Ye | Unlimited | Forbidden |
 | Swordsoul | Monster/Effect | Swordsoul Strategist Longyuan | Unlimited | Forbidden |
 | Swordsoul | Monster/Synchro | Swordsoul Supreme Sovereign - Chengying | Unlimited | Forbidden |
 | Tearlaments | Monster/Effect | Tearlaments Reinoheart | Unlimited | Forbidden |
 | Therion | Monster/Effect | Therion "King" Regulus | Unlimited | Forbidden |
 | Train | Monster/Xyz | Superdreadnought Rail Cannon Juggernaut Liebe | Unlimited | Forbidden |
+| Traptrix | Monster/Link | Traptrix Sera | Unlimited | Forbidden |
 | Umi | Monster/Effect | Ocean Dragon Lord - Kairyu-Shin | Unlimited | Forbidden |
 | Unchained | Monster/Effect | Unchained Soul of Sharvara | Unlimited | Limited |
 | Unchained | Monster/Effect | Unchained Twins - Sarama | Unlimited | Limited |
