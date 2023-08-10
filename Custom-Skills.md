@@ -237,6 +237,20 @@ Some decks that can fulfill this Skill's requirements:
 
 ***
 
+## Spooky Surprise
+
+![Spooky Surprise](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360006514.jpg)
+> Change 2 face-down monsters you control with the same original Attribute to face-up Defense Position, and 1 face-up monster your opponent controls to face-down Defense Position. Your opponent takes no damage until the end of this turn, also, you cannot Special Summon monsters for the rest of this turn, except monsters with the same original Attribute as those monsters you control. This Skill can only be used once per Duel.
+
+This Skill is aimed at decks focused on Flip monsters or monsters with Flip-like effects. While a weaker version of [Ghostrick Scare](https://yugipedia.com/wiki/Ghostrick_Scare), this gives many Flip decks the ability of activating their Flip effects during the same turn their monsters were Set.
+
+Some decks that can make good use of this Skill and ignore its Attribute limitation:
+* [Ghostrick](https://yugipedia.com/wiki/Ghostrick), as they're all DARK
+* [Krawler](https://yugipedia.com/wiki/Krawler), as they're all EARTH
+* [Worm](https://yugipedia.com/wiki/Worm), as they're all LIGHT
+* [Tindangle](https://yugipedia.com/wiki/Tindangle), as they're all DARK
+* [Penguin](https://yugipedia.com/wiki/Penguin), as they're all WATER
+
 ## Breath of the Stormwinds
 
 ![Breath of the Stormwinds](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360007506.jpg)
