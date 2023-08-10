@@ -106,13 +106,15 @@ Some decks that could benefit from this Skill:
 ## Ace Investor
 
 ![Ace Investor](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003509.jpg)
-> During your End Phase, you can gain LP equal to twice the amount of LP you paid this turn. This Skill can only be used once per Duel.
+> You can only activate this Skill after you paid 2000 or more LP. For the rest of this Duel, apply the following Skill.  
+● Once per turn, during your End Phase, gain LP equal to quarter the amount of LP you paid this Duel.
 
-Useful in decks that pay lots of LP during their own turns. The more LP you spend in a turn, the larger the reward during the End Phase, so effects that pay half of your LP can be advantageous if used in the beginning of the duel.
+Useful in decks that pay lots of LP and want the duel to last for multiple turns. The more turns you last after activating, the larger the reward throughout the duel. If you can invest the initial fee as early as turn 1, you'll have recovered all of it by turn 7 and start profiting by turn 9. However, even if the duel doesn't last as long, receiving back a part of your LP investments may already be enough to help you survive an otherwise lost game.
 
 Some decks that could benefit from this Skill:
+* [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra_(series)), especially due to [Sun God Unification](https://yugipedia.com/wiki/Sun_God_Unification)'s effect to pay all of your LP but the last 100 and then tribute Ra to recover all the LP paid. The payment will still count for Ace Investor's End Phase effect, even though Sun God Unification already recovered all of it
+* [Counter Fairy](https://yugipedia.com/wiki/Counter_Fairy), since the deck relies on powerful Counter Traps with high LP costs like the [Solemn](https://yugipedia.com/wiki/Solemn) series
 * [Vampire](https://yugipedia.com/wiki/Vampire), since most monsters pay LP to activate their effects
-* [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra_(series)), due to [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra)'s effect to pay all of your LP but the last 100
 * [Galaxy](https://yugipedia.com/wiki/Galaxy), due to [Numbers Last Hope](https://yugipedia.com/wiki/Numbers_Last_Hope) paying half your LP, [Galaxy Trance](https://yugipedia.com/wiki/Galaxy_Trance) paying 2000 LP and [Photon Hand](https://yugipedia.com/wiki/Photon_Hand) paying 1000 LP
 * [HERO](https://yugipedia.com/wiki/HERO), due to [A Hero Lives](https://yugipedia.com/wiki/A_Hero_Lives) paying half your LP and [Instant Contact](https://yugipedia.com/wiki/Instant_Contact) paying 1000 LP
 * [Ruin & Demise](https://yugipedia.com/wiki/Ruin_%26_Demise), due to both [Demise, King of Armageddon](https://yugipedia.com/wiki/Demise,_King_of_Armageddon) and [Demise, Supreme King of Armageddon](https://yugipedia.com/wiki/Demise,_Supreme_King_of_Armageddon) paying 2000 LP for their effects
