@@ -97,7 +97,6 @@ Several changes were made to the list in order to reach a more friendly environm
 | Card type | Card | TCG status | Custom status |
 |---|---|---|---|
 | Monster/Effect | Endymion, the Mighty Master of Magic | Unlimited | Forbidden |
-| Monster/Effect | Immortal Phoenix Gearfried | Unlimited | Forbidden |
 | Monster/Effect | Therion "King" Regulus | Unlimited | Forbidden |
 | Monster/Ritual | Herald of Perfection | Unlimited | Forbidden |
 | Monster/Ritual | Herald of Ultimateness | Unlimited | Forbidden |
@@ -128,10 +127,10 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Synchro | Geomathmech Final Sigma | Unlimited | Forbidden |
 | Monster/Xyz | Number 59: Crooked Cook | Unlimited | Forbidden |
 | Monster/Xyz | Raidraptor - Ultimate Falcon | Unlimited | Forbidden |
-| Monster/Link | Giant Beetrooper Invincible Atlas | Unlimited | Forbidden |
 | Monster/Link | Marincess Crystal Heart | Unlimited | Forbidden |
 | Monster/Link | Mekk-Knight Crusadia Avramax | Unlimited | Forbidden |
 | Monster/Link | The Arrival Cyberse @Ignister | Unlimited | Forbidden |
+| Monster/Link | Giant Beetrooper Invincible Atlas | Unlimited | Limited |
 
 ## Generic Turn Skips
 
@@ -159,7 +158,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Altergeist | Trap | Altergeist Protocol | Unlimited | Limited |
 | Ancient Gear | Monster/Fusion | Chaos Ancient Gear Giant | Unlimited | Forbidden |
 | Aroma | Monster/Link | Aromaseraphy Jasmine | Unlimited | Forbidden |
-| Beetrooper | Monster/Link | Giant Beetrooper Invincible Atlas | Unlimited | Forbidden |
+| Beetrooper | Monster/Link | Giant Beetrooper Invincible Atlas | Unlimited | Limited |
 | Blackwing | Monster/Synchro | Blackwing Full Armor Master | Unlimited | Forbidden |
 | Blue-Eyes | Monster/Ritual | Blue-Eyes Chaos MAX Dragon | Unlimited | Forbidden |
 | Borrel | Monster/Synchro | Borreload Savage Dragon | Unlimited | Forbidden |
