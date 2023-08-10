@@ -5,14 +5,14 @@ Your chosen Character is public even before you activate your Skill, so it will 
 # XenorrK
 ![XenorrK](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199798.jpg)
 
-## Likes:
+## Likes
 * Normal Monsters
 * Tokens
 * Gemini Monsters
 * Ritual Monsters
 * Overarching Card Lore
 
-## Associated Archetypes:
+## Associated Archetypes
 * [Igknight](https://yugipedia.com/wiki/Igknight)
 * [Impcantation](https://yugipedia.com/wiki/Impcantation)
 * [World Legacy](https://yugipedia.com/wiki/World_Legacy)
@@ -20,7 +20,7 @@ Your chosen Character is public even before you activate your Skill, so it will 
 * [Springans](https://yugipedia.com/wiki/Springans)
 * [Mannadium](https://yugipedia.com/wiki/Mannadium)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Adventure Awaits!](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#adventure-awaits)
 * [A New Life - Galatea](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#a-new-life---galatea)
@@ -30,18 +30,18 @@ Your chosen Character is public even before you activate your Skill, so it will 
 # Samkeri
 ![Samkeri](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199799.jpg)
 
-## Likes:
+## Likes
 * LIGHT monsters
 * DARK monsters
 * Overarching Card Lore
 
-## Associated Archetypes:
+## Associated Archetypes
 * [tellarknight](https://yugipedia.com/wiki/tellarknight)
 * [Vampire](https://yugipedia.com/wiki/Vampire)
 * [Mekk-Knight](https://yugipedia.com/wiki/Mekk-Knight)
 * [Orcust](https://yugipedia.com/wiki/Orcust)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Chaos Recall](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#chaos-recall)
 * [A New Life - Galatea](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#a-new-life---galatea)
@@ -52,18 +52,18 @@ Your chosen Character is public even before you activate your Skill, so it will 
 # Lucpenpac
 ![Lucpenpac](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199800.jpg)
 
-## Likes:
+## Likes
 * Pyro monsters
 * Investment mechanics
 * Ice Barrier dragons
 
-## Associated Archetypes:
+## Associated Archetypes
 * [Laval](https://yugipedia.com/wiki/Laval)
 * [Volcanic](https://yugipedia.com/wiki/Volcanic)
 * [Ice Barrier](https://yugipedia.com/wiki/Ice_Barrier)
 * [Superheavy Samurai](https://yugipedia.com/wiki/Superheavy_Samurai)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Ace Investor](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#ace-investor)
 * [Blazing Rebirth](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#blazing-rebirth)
@@ -74,16 +74,16 @@ Your chosen Character is public even before you activate your Skill, so it will 
 # Mary
 ![Mary](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199801.jpg)
 
-## Likes:
+## Likes
 * Fusion Monsters
 * High ATK beatdown strategies
 
-## Associated Archetypes:
+## Associated Archetypes
 * [Frightfur](https://yugipedia.com/wiki/Frightfur)
 * [Predaplant](https://yugipedia.com/wiki/Predaplant)
 * [Abyss Actor](https://yugipedia.com/wiki/Abyss_Actor)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Vanilla Flavored Fusion](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#vanilla-flavored-fusion)
 * [Overload](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#overload)
@@ -93,19 +93,19 @@ Your chosen Character is public even before you activate your Skill, so it will 
 # Pusa caspica
 ![Pusa caspica](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199802.jpg)
 
-## Likes:
+## Likes
 * Low level monsters
 * Aqua monsters
 * Cute monsters
 * Ice Barrier dragons
 
-## Associated Archetypes:
+## Associated Archetypes
 * [Skull Servant](https://yugipedia.com/wiki/Wight)
 * [Frog](https://yugipedia.com/wiki/Frog)
 * [Ojama](https://yugipedia.com/wiki/Ojama)
 * [Melffy](https://yugipedia.com/wiki/Melffy)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Scions of the Ice Dragons](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#scions-of-the-ice-dragons)
 * [Little Guys Stick Together](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#little-guys-stick-together)
@@ -115,32 +115,33 @@ Your chosen Character is public even before you activate your Skill, so it will 
 # Spookartoon
 ![Spookartoon](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199803.jpg)
 
-## Likes:
+## Likes
 * DARK monsters
 * Flip Effect Monsters
 
-## Associated Archetypes:
+## Associated Archetypes
 * [Ghostrick](https://yugipedia.com/wiki/Ghostrick)
 * [Kozmo](https://yugipedia.com/wiki/Kozmo)
 * [Magician Girl](https://yugipedia.com/wiki/Magician_Girl)
 * [Archfiend](https://yugipedia.com/wiki/Archfiend)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Chaos Recall](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#chaos-recall)
+* [Spooky Surprise](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#spooky-surprise)
 
 ***
 
 # Mushi
 ![Mushi](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/307199804.jpg)
 
-## Likes:
+## Likes
 * Insect monsters
 * Plant monsters
 * Floodgates
 * Burn damage
 
-## Associated Archetypes:
+## Associated Archetypes
 * [Sylvan](https://yugipedia.com/wiki/Sylvan)
 * [Battlewasp](https://yugipedia.com/wiki/Battlewasp)
 * [Beetrooper](https://yugipedia.com/wiki/Beetrooper)
@@ -148,6 +149,6 @@ Your chosen Character is public even before you activate your Skill, so it will 
 * [Fortune Fairy](https://yugipedia.com/wiki/Fortune_Fairy)
 * [Stall Burn](https://yugipedia.com/wiki/Burn_Deck#Stall_Burn)
 
-## Skills:
+## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Breath of the Stormwinds](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#breath-of-the-stormwinds)
