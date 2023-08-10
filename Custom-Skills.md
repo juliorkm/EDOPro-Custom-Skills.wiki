@@ -87,22 +87,6 @@ Decks that can make good use of this Skill:
 
 ***
 
-## Chaos Recall
-
-![Chaos Recall](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360002502.jpg)
-> During your End Phase, you can add 1 of your LIGHT or DARK banished monsters to your hand. This Skill can only be used once per turn, and twice per Duel.
-
-This Skill is useful in decks that consistently banish their own LIGHT and/or DARK monsters, serving as recovery for the following turns.
-
-Some decks that could benefit from this Skill:
-* [Thunder Dragon](https://yugipedia.com/wiki/Thunder_Dragon_(archetype))
-* [Chaos](https://yugipedia.com/wiki/Chaos)
-* [Kozmo](https://yugipedia.com/wiki/Kozmo)
-* [The Phantom Knights](https://yugipedia.com/wiki/The_Phantom_Knights)
-* [Skull Servant](https://yugipedia.com/wiki/Wight)
-
-***
-
 ## Ace Investor
 
 ![Ace Investor](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003509.jpg)
@@ -236,6 +220,22 @@ Some decks that can fulfill this Skill's requirements:
 * [Burning Abyss](https://yugipedia.com/wiki/Burning_Abyss), as long as you don't control [Beatrice, Lady of the Eternal](https://yugipedia.com/wiki/Beatrice,_Lady_of_the_Eternal) or a Link Monster
 
 **Hint:** If you control multiple Rank 4+ monsters, you can use them to Xyz Summon [Number F0: Utopic Future](https://yugipedia.com/wiki/Number_F0:_Utopic_Future), which counts as a Rank 1.
+
+***
+
+## Chaos Recall
+
+![Chaos Recall](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360006502.jpg)
+> During your End Phase, you can add 1 of your LIGHT or DARK banished monsters to your hand. This Skill can only be used once per turn, and twice per Duel.
+
+This Skill is useful in decks that consistently banish their own LIGHT and/or DARK monsters, serving as recovery for the following turns.
+
+Some decks that could benefit from this Skill:
+* [Thunder Dragon](https://yugipedia.com/wiki/Thunder_Dragon_(archetype))
+* [Chaos](https://yugipedia.com/wiki/Chaos)
+* [Kozmo](https://yugipedia.com/wiki/Kozmo)
+* [The Phantom Knights](https://yugipedia.com/wiki/The_Phantom_Knights)
+* [Skull Servant](https://yugipedia.com/wiki/Wight)
 
 ***
 
