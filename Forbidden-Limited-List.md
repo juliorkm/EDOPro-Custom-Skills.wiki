@@ -77,7 +77,6 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Effect | The Winged Dragon of Ra - Sphere Mode | Unlimited | Forbidden |
 | Monster/Fusion | Quintet Magician | Unlimited | Forbidden |
 | Monster/Fusion | Supreme King Z-ARC | Unlimited | Forbidden |
-| Monster/Fusion | The First Darklord | Unlimited | Forbidden |
 | Monster/Xyz | Divine Arsenal AA-ZEUS - Sky Thunder | Unlimited | Forbidden |
 | Monster/Xyz | Evilswarm Exciton Knight | Unlimited | Forbidden |
 | Monster/Link | Topologic Bomber Dragon | Unlimited | Forbidden |
@@ -183,7 +182,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Dark Magician / Red-Eyes | Monster/Fusion | Red-Eyes Dark Dragoon | Unlimited | Forbidden |
 | Dark World | Monster/Fusion | Colorless, Chaos King of Dark World | Unlimited | Forbidden |
 | Dark World | Monster/Fusion | Grapha, Dragon Overlord of Dark World | Unlimited | Forbidden |
-| Darklord | Monster/Fusion | The First Darklord | Unlimited | Forbidden |
+| Darklord | Monster/Fusion | The First Darklord | Unlimited | Limited |
 | Dinosaur | Monster/Effect | Ultimate Conductor Tyranno | Unlimited | Forbidden |
 | Dogmatika | Monster/Ritual | Dogmatika Alba Zoa | Unlimited | Forbidden |
 | Drytron | Spell | Drytron Nova | Unlimited | Forbidden |
