@@ -152,3 +152,4 @@ Your chosen Character is public even before you activate your Skill, so it will 
 ## Skills
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Breath of the Stormwinds](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#breath-of-the-stormwinds)
+* [Overlay Rebuilding](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#overlay-rebuilding)
