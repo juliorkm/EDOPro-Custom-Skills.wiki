@@ -283,9 +283,9 @@ Some decks that can easily be played with only Xyz Monsters in their Extra Deck:
 * [Time Thief](https://yugipedia.com/wiki/Time_Thief), which can rank-up into [Valiant Shark Lancer](https://yugipedia.com/wiki/Valiant_Shark_Lancer)
 
 Some generic rank-up targets that could be interesting:
-| Materials | Xyz Monster to be summoned | Potential Rank-Up target | Observation |
-| --- | --- | --- | --- |
-| 2 Level 3 monsters | [Number 71: Rebarian Shark](https://yugipedia.com/wiki/Number_71:_Rebarian_Shark) | [Evilswarm Ophion](https://yugipedia.com/wiki/Evilswarm_Ophion) | |
-| 2 Level 3 monsters | [Dante, Traveler of the Burning Abyss](https://yugipedia.com/wiki/Dante,_Traveler_of_the_Burning_Abyss) | [Stellarknight Triverr](https://yugipedia.com/wiki/Stellarknight_Triverr) | |
-| 2 Level 4 monsters | [Super Quantal Mech Beast Aeroboros](https://yugipedia.com/wiki/Super_Quantal_Mech_Beast_Aeroboros) | [Cyber Dragon Nova](https://yugipedia.com/wiki/Cyber_Dragon_Nova) | Can be used to summon [Cyber Dragon Infinity](https://yugipedia.com/wiki/Cyber_Dragon_Infinity) |
-| 2 Level 4 monsters | [Number 106: Giant Hand](https://yugipedia.com/wiki/Number_106:_Giant_Hand) | [Number C106: Giant Red Hand](https://yugipedia.com/wiki/Number_C106:_Giant_Red_Hand) | |
+| Materials | Xyz Monster to be summoned | Type | Potential Rank-Up target | Observation |
+| --- | --- | --- | --- | --- |
+| 2 Level 3 monsters | [Number 71: Rebarian Shark](https://yugipedia.com/wiki/Number_71:_Rebarian_Shark) | Dragon | [Evilswarm Ophion](https://yugipedia.com/wiki/Evilswarm_Ophion) | |
+| 2 Level 3 monsters | [Dante, Traveler of the Burning Abyss](https://yugipedia.com/wiki/Dante,_Traveler_of_the_Burning_Abyss) | Warrior | [Stellarknight Triverr](https://yugipedia.com/wiki/Stellarknight_Triverr) | |
+| 2 Level 4 monsters | [Super Quantal Mech Beast Aeroboros](https://yugipedia.com/wiki/Super_Quantal_Mech_Beast_Aeroboros) | Machine | [Cyber Dragon Nova](https://yugipedia.com/wiki/Cyber_Dragon_Nova) | Can be used to summon [Cyber Dragon Infinity](https://yugipedia.com/wiki/Cyber_Dragon_Infinity) |
+| 2 Level 4 monsters | [Number 106: Giant Hand](https://yugipedia.com/wiki/Number_106:_Giant_Hand) | Rock | [Number C106: Giant Red Hand](https://yugipedia.com/wiki/Number_C106:_Giant_Red_Hand) | |
