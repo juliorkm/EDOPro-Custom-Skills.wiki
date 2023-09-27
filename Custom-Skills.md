@@ -280,12 +280,13 @@ Some decks that can easily be played with only Xyz Monsters in their Extra Deck:
 * [Gunkan](https://yugipedia.com/wiki/Gunkan), which can rank-up into either [Gunkan Suship Uni-class Super-Dreadnought](https://yugipedia.com/wiki/Gunkan_Suship_Uni-class_Super-Dreadnought) or [N.As.H. Knight](https://yugipedia.com/wiki/N.As.H._Knight)
 * [Battlin' Boxer](https://yugipedia.com/wiki/Battlin'_Boxer), which can rank-up into its [Number C](https://yugipedia.com/wiki/Number_C) monsters
 * [Bujin](https://yugipedia.com/wiki/Bujin), which can rank-up into [Valiant Shark Lancer](https://yugipedia.com/wiki/Valiant_Shark_Lancer)
-* [Time Thief](https://yugipedia.com/wiki/Time_Thief), which can rank-up into [Valiant Shark Lancer](https://yugipedia.com/wiki/Valiant_Shark_Lancer)
+* [Time Thief](https://yugipedia.com/wiki/Time_Thief)
 
 Some generic rank-up targets that could be interesting:
 | Materials | Xyz Monster to be summoned | Type | Potential Rank-Up target | Observation |
 | --- | --- | --- | --- | --- |
 | 2 Level 3 monsters | [Number 71: Rebarian Shark](https://yugipedia.com/wiki/Number_71:_Rebarian_Shark) | Dragon | [Evilswarm Ophion](https://yugipedia.com/wiki/Evilswarm_Ophion) | |
 | 2 Level 3 monsters | [Dante, Traveler of the Burning Abyss](https://yugipedia.com/wiki/Dante,_Traveler_of_the_Burning_Abyss) | Warrior | [Stellarknight Triverr](https://yugipedia.com/wiki/Stellarknight_Triverr) | |
+| 2 Level 4 monsters | [Number 70: Malevolent Sin](https://yugipedia.com/wiki/Number_70:_Malevolent_Sin) | Insect | [Digital Bug Corebage](https://yugipedia.com/wiki/Digital_Bug_Corebage) | Can be used to summon [Digital Bug Rhinosebus](https://yugipedia.com/wiki/Digital_Bug_Rhinosebus) |
 | 2 Level 4 monsters | [Super Quantal Mech Beast Aeroboros](https://yugipedia.com/wiki/Super_Quantal_Mech_Beast_Aeroboros) | Machine | [Cyber Dragon Nova](https://yugipedia.com/wiki/Cyber_Dragon_Nova) | Can be used to summon [Cyber Dragon Infinity](https://yugipedia.com/wiki/Cyber_Dragon_Infinity) |
 | 2 Level 4 monsters | [Number 106: Giant Hand](https://yugipedia.com/wiki/Number_106:_Giant_Hand) | Rock | [Number C106: Giant Red Hand](https://yugipedia.com/wiki/Number_C106:_Giant_Red_Hand) | |
