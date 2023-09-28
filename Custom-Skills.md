@@ -2,7 +2,7 @@ Skills aren't treated as cards or card effects, and they don't start a Chain. Ca
 
 Each Skill will often be useful in multiple decks, with few exceptions. Some Skills may be created to salvage decks that were hit too hardly by the banlist, but cards will never be banned in response to a Skill making a certain deck too strong.
 
-There are currently 12 Custom Skills. Skills are split between Generic and Specific. Every character can use every Generic Skill, and each character can use at least 1 Specific Skill.
+There are currently 15 Custom Skills. Skills are split between Generic and Specific. Every character can use every Generic Skill, and each character can use at least 1 Specific Skill.
 
 # Generic Skills
 
