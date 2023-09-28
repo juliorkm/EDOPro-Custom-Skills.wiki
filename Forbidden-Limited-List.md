@@ -1,4 +1,4 @@
-The custom Forbidden/Limited list is based on the [official TCG's June 2023 F/L list](https://yugipedia.com/wiki/June_2023_Lists_(TCG)).
+The custom Forbidden/Limited list is based on the [official TCG's September 2023 F/L list](https://yugipedia.com/wiki/September_2023_Lists_(TCG)).
 
 Several changes were made to the list in order to reach a more friendly environment, where old and new decks can compete without a huge power difference.
 
@@ -6,12 +6,10 @@ Several changes were made to the list in order to reach a more friendly environm
 
 | Card type | Card | TCG status | Custom status | Reason |
 |---|---|---|---|---|
-| Monster/Effect | Herald of Orange Light | Semi-Limited | Unlimited | With heavy nerfs to Fairy decks like Ishizu and Drytron Herald, this card is no longer a threat. |
 | Monster/Effect | Lunalight Tiger | Limited | Unlimited | There aren't enough generic Rank 4s available in this format to justify playing Tiger as an engine, releasing it will mostly only buff Lunalights. |
 | Monster/Effect | Orcust Harp Horror | Forbidden | Limited | By banning Orcustrated Babel, Orcust monsters become less threatening during the opponent's turn, with their only interruptions being from Traps and the few generic Links. |
 | Monster/Effect | Ronintoadin | Forbidden | Unlimited | Ronin was only banned to nerf Spright and to release Substitoad. Spright is already decently hit, so this banning is no longer necessary. |
 | Monster/Link | Striker Dragon | Limited | Unlimited | With most of the generic Extra Deck cards that Rokkets used being banned, there's no point in keeping their Link-1 restricted. |
-| Monster/Link | Superheavy Samurai Scarecrow | Forbidden | Limited | By banning Wakaushi, Superheavy Samurais lack powerful endboards. Having a copy of Scarecrow boosts consistency in exchange. |
 | Spell | Pot of Desires | Semi-Limited | Unlimited | A single extra copy of Desires won't break any deck in this format, but could improve consistency of certain decks. |
 
 ## Generic Handtraps
@@ -87,7 +85,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Spell | Super Polymerization | Unlimited | Forbidden |
 | Spell | Lightning Storm | Semi-Limited | Forbidden |
 | Spell | Harpie's Feather Duster | Limited | Forbidden |
-| Spell | Dark Hole | Unlimited | Limited |
+| Spell | Dark Hole | Unlimited | Semi-Limited |
 | Trap | Evenly Matched | Unlimited | Forbidden |
 | Trap | Witch's Strike | Unlimited | Forbidden |
 
@@ -124,6 +122,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Ritual | Blue-Eyes Chaos MAX Dragon | Unlimited | Forbidden |
 | Monster/Synchro | Blackwing Full Armor Master | Unlimited | Forbidden |
 | Monster/Synchro | Geomathmech Final Sigma | Unlimited | Forbidden |
+| Monster/Synchro | Psychic End Punisher | Unlimited | Forbidden |
 | Monster/Xyz | Number 59: Crooked Cook | Unlimited | Forbidden |
 | Monster/Xyz | Raidraptor - Ultimate Falcon | Unlimited | Forbidden |
 | Monster/Link | Marincess Crystal Heart | Unlimited | Forbidden |
@@ -186,9 +185,11 @@ Several changes were made to the list in order to reach a more friendly environm
 | Dinosaur | Monster/Effect | Ultimate Conductor Tyranno | Unlimited | Forbidden |
 | Dogmatika | Monster/Ritual | Dogmatika Alba Zoa | Unlimited | Forbidden |
 | Drytron | Spell | Drytron Nova | Unlimited | Forbidden |
+| Eldlich | Trap | Conquistador of the Golden Land | Unlimited | Limited |
 | Eldlich | Trap | Eldlixir of Scarlet Sanguine | Unlimited | Limited |
 | Endymion | Monster/Effect | Endymion, the Mighty Master of Magic | Unlimited | Forbidden |
 | Fleur | Monster/Synchro | Baronne de Fleur | Unlimited | Forbidden |
+| Floowandereeze | Monster/Effect | Floowandereeze & Empen | Unlimited | Limited |
 | Floowandereeze | Spell | Floowandereeze and the Magnificent Map | Unlimited | Limited |
 | Frog | Monster/Effect | Substitoad | Limited | Forbidden |
 | Frog | Monster/Xyz | Toadally Awesome | Unlimited | Limited |
@@ -214,7 +215,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Ishizu | Monster/Effect | Mudora the Sword Oracle | Limited | Forbidden |
 | Kaiju | Spell | Interrupted Kaiju Slumber | Unlimited | Forbidden |
 | Kashtira | Monster/Effect | Kashtira Fenrir | Unlimited | Forbidden |
-| Kashtira | Monster/Xyz | Kashtira Shangri-Ira | Unlimited | Forbidden |
+| Kashtira | Monster/Xyz | Kashtira Shangri-Ira | Unlimited | Limited |
 | Knightmare | Monster/Link | Knightmare Gryphon | Unlimited | Forbidden |
 | Labrynth | Trap | Welcome Labrynth | Unlimited | Forbidden |
 | lswarm | Monster/Xyz | Evilswarm Exciton Knight | Unlimited | Forbidden |
@@ -241,11 +242,15 @@ Several changes were made to the list in order to reach a more friendly environm
 | Plunder Patroll | Monster/Link | Blackbeard, the Plunder Patroll Captain | Unlimited | Forbidden |
 | Predaplant | Monster/Fusion | Predaplant Dragostapelia | Unlimited | Forbidden |
 | PSY-Frame | Monster/Effect | PSY-Framegear Delta | Unlimited | Semi-Limited |
+| Purrely | Monster/Xyz | Expurrely Noir | Unlimited | Forbidden |
 | Purrely | Spell | Purrely Sleepy Memory | Unlimited | Limited |
 | Raidraptor | Monster/Xyz | Raidraptor - Ultimate Falcon | Unlimited | Forbidden |
+| Rescue-ACE | Monster/Effect | Rescue-ACE Turbulence | Unlimited | Limited |
+| Rescue-ACE | Spell | EMERGENCY! | Unlimited | Limited |
 | Rikka | Spell | Rikka Konkon | Unlimited | Forbidden |
 | Rokket | Spell | Quick Launch | Unlimited | Limited |
 | Runick | Spell | Runick Fountain | Unlimited | Forbidden |
+| Salamangreat | Monster/Effect | Salamangreat Gazelle | Unlimited | Limited |
 | Salamangreat | Monster/Fusion | Salamangreat Violet Chimera | Unlimited | Forbidden |
 | Salamangreat | Monster/Xyz | Salamangreat Miragestallio | Unlimited | Forbidden |
 | Salamangreat | Spell | Salamangreat Circle | Unlimited | Limited |
