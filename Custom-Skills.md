@@ -90,7 +90,7 @@ Decks that can make good use of this Skill:
 ## The Hero's Journey
 
 ![The Hero's Journey](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360001516.jpg)
-> Can only be used turn 3 and onward. During your Draw Phase, instead of conducting your normal draw, you can send 1 monster from your Deck to the GY and reveal 3 Spell/Traps with different names from your Deck, that mention the sent monster's name. Then, your opponent chooses 1 for you to add to your hand, and you shuffle the rest back into your Deck. If you control a monster with the sent monster's name, or that mentions it, you can choose the card to add to your hand, instead of your opponent choosing.
+> Can only be used turn 3 and onward. During your Draw Phase, if your opponent controls more cards than you do, instead of conducting your normal draw, you can send 1 monster from your Deck to the GY and reveal 3 Spell/Traps with different names from your Deck, that mention the sent monster's name. Then, your opponent chooses 1 for you to add to your hand, and you shuffle the rest back into your Deck. If you control a monster with the sent monster's name, or that mentions it, you can choose the card to add to your hand, instead of your opponent choosing.
 
 This Skill is designed specifically for decks that are designed around a specific Main Deck monster, with much of their support being Spells/Traps that mention said monster. Despite not doing anything in the first 2 turns of the duel, this Skill greatly improves consistency of such decks in the long run. Do note that you need to have your deck's hero in Deck AND have 3 different copies of its Spells/Traps still in Deck to activate this Skill.
 
@@ -98,15 +98,20 @@ Decks that have numerous Spells/Traps that mention the same monster:
 | Hero Monster | Archetypes | Some monsters that mention the Hero Monster | Some Spells/Traps that can be added |
 |---|---|---|---|
 | Fallen of Albaz | Branded<br>Despia<br>Dogmatika<br>Springans | Albaz Dragons<br>Blazing Cartesia, the Virtuous<br>Despian Quaeritis<br>Springans Merrymaker | Branded Fusion<br>Branded in White<br>Branded in High Spirits<br>Branded in Red<br>Nadir Servant<br>Dogmatika Encounter<br>Decisive Battle of Golgonda<br>Springans Blast! |
-| Visas Starfrost | Scareclaw<br>Tearlaments<br>Mannadium | Visas Amritara<br>Scareclaw Light-Heart<br>Vicious Astraloud<br>Mannadium Prime-Heart | Primitive Planet Reichphobia<br>Primeval Planet Perlereino<br>Peaceful Planet Calarium<br>Scareclaw Arrival<br>Scareclaw Defanging<br>Tearlaments Grief<br>Mannadium Imaginings<br>Trivikarma |
-| Dark Magician<br>Dark Magician Girl | Dark Magician | Fusion Monsters that list "Dark Magician" or "Dark Magician Girl"<br>Palladium Oracle Mahad<br>Palladium Oracle Mana<br>Apprentice Illusion Magician | Magician Navigation<br>Eternal Soul<br>Magician's Salvation<br>Dark Magical Circle<br>Chaos Form<br>Secrets of Dark Magic |
+| Visas Starfrost | Scareclaw<br>Tearlaments<br>Mannadium | Visas Amritara<br>Scareclaw Light-Heart<br>Vicious Astraloud<br>Mannadium Prime-Heart | Primitive Planet Reichphobia<br>Primeval Planet Perlereino<br>Peaceful Planet Calarium<br>Scareclaw Arrival<br>Scareclaw Defanging<br>Tearlaments Grief<br>Tearlaments Metanoise<br>Mannadium Imaginings<br>Mannadium Abscission<br>Trivikarma |
+| Dark Magician<br>Dark Magician Girl | Dark Magician | Fusion Monsters that list "Dark Magician" or "Dark Magician Girl"<br>Magician of Chaos<br>Magician of Dark Illusion<br>Palladium Oracle Mahad<br>Palladium Oracle Mana<br>Apprentice Illusion Magician<br>Magician's Rod | Magician Navigation<br>Eternal Soul<br>Magician's Salvation<br>Dark Magical Circle<br>Chaos Form<br>Secrets of Dark Magic |
 | Blue-Eyes White Dragon | Blue-Eyes | "Blue-Eyes" Fusion Monsters<br>Blue-Eyes Alternative White Dragon<br>Blue-Eyes Jet Dragon<br>Blue-Eyes Abyss Dragon<br>Blue-Eyes Solid Dragon | Bingo Machine, Go!!!<br>True Light<br>Ultimate Fusion<br>Chaos Form<br>The Ultimate Creature of Destruction |
 | Elemental HERO Neos | Neo-Spacian<br>Elemental HERO | "Neos" Fusion Monsters | Miracle Contact<br>Instant Contact<br>Neos Fusion<br>Favorite Contact<br>Over Fusion |
-| Harpie Lady<br>Harpie Lady Sisters | Harpie | Most "Harpie" monsters |  |
-| Cyber Dragon | Cyber Dragon | Most "Cyber Dragon" monsters<br>All "Chimeratech" monsters<br>All "Cyber" LIGHT Machine Fusion Monsters |  |
-| Galaxy-Eyes Photon Dragon | Galaxy<br>Photon |  |  |
+| Harpie Lady<br>Harpie Lady Sisters | Harpie | Most "Harpie" monsters | Harpies' Hunting Ground<br>Elegant Egotist<br>Hysteric Party<br>Harpie's Feather Rest |
+| The Winged Dragon of Ra | The Winged Dragon of Ra| The Winged Dragon of Ra - Immortal Phoenix<br>Guardian Slime<br>Ra's Disciple | Ancient Chant<br>Blaze Cannon<br>Dark Spell Regeneration<br>Millennium Revelation<br>Sun God Unification<br>The True Sun God |
+| Cyber Dragon | Cyber Dragon | Most "Cyber Dragon" monsters<br>All "Chimeratech" monsters<br>All "Cyber" LIGHT Machine Fusion Monsters | Cyber Network<br>Cyber Repair Plant<br>Cybernetic Overflow<br>Cybernetic Revolution |
+| Hamon, Lord of Striking Thunder<br>Uria, Lord of Searing Flames<br>Raviel, Lord of Phantasms | Sacred Beasts | All Sacred Beast support monsters | Fallen Paradise<br>Awakening of the Sacred Beasts<br>Cerulean Skyfire<br>Dimension Fusion Destruction<br>Hyper Blaze<br>Opening of the Spirit Gates |
+| Galaxy-Eyes Photon Dragon | Galaxy<br>Photon | Neo Galaxy-Eyes Photon Dragon<br>Galaxy-Eyes Solflare Dragon<br>Starliege Lord Galaxion<br>Starliege Photon Blast Dragon | Galaxy Hundred<br>Hyper Galaxy<br>Photon Change<br>Photon Hand |
+| King's Knight<br>Jack's Knight<br>Queen's Knight | Poker Knights | Arcana Triumph Joker<br>Arcana Knight Joker<br>Royal Straight Slasher<br>Joker's Knight<br>Imperial Bower | Court of Cards<br>Face Card Fusion<br>Joker's Straight<br>Joker's Wild<br>Royal Straight<br>Thunderspeed Summon |
+| Kuriboh | Kuriboh | Kuribabylon<br>Kuribah<br>Kuribee<br>Kuribeh | The Flute of Summoning Kuriboh<br>Multiply<br>Detonate<br>Five Star Twilight |
 | Sanga of the Thunder<br>Kazejin<br>Suijin | Gate Guardian | All "Gate Guardian" monsters | Riryoku Guardian<br>Labyrinth Wall Shadow<br>Double Attack! Wind and Thunder!!<br>Prey of the Jirai Gumo |
-| Phantasm Spiral Dragon | Phantasm Spiral | | <br>Phantasm Spiral Wave<br>Phantasm Spiral Crash<br>Phantasm Spiral Grip<br>Phantasm Spiral Assault |
+| Phantasm Spiral Dragon | Phantasm Spiral | | Phantasm Spiral Wave<br>Phantasm Spiral Crash<br>Phantasm Spiral Grip<br>Phantasm Spiral Assault |
+| Ruin, Queen of Oblivion<br>Demise, King of Armageddon | Ruin & Demise | Ruin, Supreme Queen of Oblivion<br>Demise, Supreme King of Armageddon | End of the World<br>Breaking of the World<br>Cycle of the World<br>Turning of the World |
 | Eldlich the Golden Lord | Eldlich | Eldlich the Mad Golden Lord | Conquistador of the Golden Land<br>Huaquero of the Golden Land<br>Guardian of the Golden Land<br> |
 
 ***
