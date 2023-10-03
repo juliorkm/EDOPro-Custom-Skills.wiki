@@ -2,7 +2,7 @@ Skills aren't treated as cards or card effects, and they don't start a Chain. Ca
 
 Each Skill will often be useful in multiple decks, with few exceptions. Some Skills may be created to salvage decks that were hit too hardly by the banlist, but cards will never be banned in response to a Skill making a certain deck too strong.
 
-There are currently 15 Custom Skills. Skills are split between Generic and Specific. Every character can use every Generic Skill, and each character can use at least 1 Specific Skill.
+There are currently 16 Custom Skills. Skills are split between Generic and Specific. Every character can use every Generic Skill, and each character can use at least 1 Specific Skill.
 
 # Generic Skills
 
@@ -84,6 +84,30 @@ Decks that can make good use of this Skill:
 * [Orcust](https://yugipedia.com/wiki/Orcust): This Skill can be used to add a material for the Orcust Link Monsters, and then revive it during the End Phase to buff either Longirsu or Dingirsu.
 * [World Legacy](https://yugipedia.com/wiki/World_Legacy): This Skill can be used in order to create Galatea and use her as either material for a Link-1 or to pay the cost of [World Legacy Landmark](https://yugipedia.com/wiki/World_Legacy_Landmark). She also facilitates the summon of [Lib the World Key Blademaster](https://yugipedia.com/wiki/Lib_the_World_Key_Blademaster), as Galatea counts as a "World Legacy" monster in your GY.
 * [World Chalice](https://yugipedia.com/wiki/World_Chalice): This Skill is situational in this deck, but can be used to trade the ability to go into Link-4s and generic Link-3s for a turn in exchange for a Token that can be used as tribute fodder for [World Legacy - "World Chalice"](https://yugipedia.com/wiki/World_Legacy_-_%22World_Chalice%22) in order to begin comboes.
+
+***
+
+## The Hero's Journey
+
+![The Hero's Journey](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360001516.jpg)
+> Can only be used turn 3 and onward. During your Draw Phase, instead of conducting your normal draw, you can send 1 monster from your Deck to the GY and reveal 3 Spell/Traps with different names from your Deck, that mention the sent monster's name. Then, your opponent chooses 1 for you to add to your hand, and you shuffle the rest back into your Deck. If you control a monster with the sent monster's name, or that mentions it, you can choose the card to add to your hand, instead of your opponent choosing.
+
+This Skill is designed specifically for decks that are designed around a specific Main Deck monster, with much of their support being Spells/Traps that mention said monster. Despite not doing anything in the first 2 turns of the duel, this Skill greatly improves consistency of such decks in the long run. Do note that you need to have your deck's hero in Deck AND have 3 different copies of its Spells/Traps still in Deck to activate this Skill.
+
+Decks that have numerous Spells/Traps that mention the same monster:
+| Hero Monster | Archetypes | Some monsters that mention the Hero Monster | Some Spells/Traps that can be added |
+|---|---|---|---|
+| Fallen of Albaz | Branded<br>Despia<br>Dogmatika<br>Springans | Albaz Dragons<br>Blazing Cartesia, the Virtuous<br>Despian Quaeritis<br>Springans Merrymaker | Branded Fusion<br>Branded in White<br>Branded in High Spirits<br>Branded in Red<br>Nadir Servant<br>Dogmatika Encounter<br>Decisive Battle of Golgonda<br>Springans Blast! |
+| Visas Starfrost | Scareclaw<br>Tearlaments<br>Mannadium | Visas Amritara<br>Scareclaw Light-Heart<br>Vicious Astraloud<br>Mannadium Prime-Heart | Primitive Planet Reichphobia<br>Primeval Planet Perlereino<br>Peaceful Planet Calarium<br>Scareclaw Arrival<br>Scareclaw Defanging<br>Tearlaments Grief<br>Mannadium Imaginings<br>Trivikarma |
+| Dark Magician<br>Dark Magician Girl | Dark Magician | Fusion Monsters that list "Dark Magician" or "Dark Magician Girl"<br>Palladium Oracle Mahad<br>Palladium Oracle Mana<br>Apprentice Illusion Magician | Magician Navigation<br>Eternal Soul<br>Magician's Salvation<br>Dark Magical Circle<br>Chaos Form<br>Secrets of Dark Magic |
+| Blue-Eyes White Dragon | Blue-Eyes | "Blue-Eyes" Fusion Monsters<br>Blue-Eyes Alternative White Dragon<br>Blue-Eyes Jet Dragon<br>Blue-Eyes Abyss Dragon<br>Blue-Eyes Solid Dragon | Bingo Machine, Go!!!<br>True Light<br>Ultimate Fusion<br>Chaos Form<br>The Ultimate Creature of Destruction |
+| Elemental HERO Neos | Neo-Spacian<br>Elemental HERO | "Neos" Fusion Monsters | Miracle Contact<br>Instant Contact<br>Neos Fusion<br>Favorite Contact<br>Over Fusion |
+| Harpie Lady<br>Harpie Lady Sisters | Harpie | Most "Harpie" monsters |  |
+| Cyber Dragon | Cyber Dragon | Most "Cyber Dragon" monsters<br>All "Chimeratech" monsters<br>All "Cyber" LIGHT Machine Fusion Monsters |  |
+| Galaxy-Eyes Photon Dragon | Galaxy<br>Photon |  |  |
+| Sanga of the Thunder<br>Kazejin<br>Suijin | Gate Guardian | All "Gate Guardian" monsters | Riryoku Guardian<br>Labyrinth Wall Shadow<br>Double Attack! Wind and Thunder!!<br>Prey of the Jirai Gumo |
+| Phantasm Spiral Dragon | Phantasm Spiral | | <br>Phantasm Spiral Wave<br>Phantasm Spiral Crash<br>Phantasm Spiral Grip<br>Phantasm Spiral Assault |
+| Eldlich the Golden Lord | Eldlich | Eldlich the Mad Golden Lord | Conquistador of the Golden Land<br>Huaquero of the Golden Land<br>Guardian of the Golden Land<br> |
 
 ***
 
