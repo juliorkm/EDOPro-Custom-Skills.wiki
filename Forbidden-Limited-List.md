@@ -53,6 +53,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Spell | Quiet Life | Unlimited | Forbidden |
 | Spell | Secret Village of the Spellcasters | Unlimited | Forbidden |
 | Spell | Dimensional Fissure | Unlimited | Limited |
+| Trap | And the Band Played On | Unlimited | Forbidden |
 | Trap | Anti-Spell Fragrance | Unlimited | Forbidden |
 | Trap | Gozen Match | Unlimited | Forbidden |
 | Trap | Lose 1 Turn | Unlimited | Forbidden |
@@ -114,6 +115,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Xyz | Number F0: Utopic Draco Future | Unlimited | Forbidden |
 | Monster/Link | Apollousa, Bow of the Goddess | Unlimited | Forbidden |
 | Monster/Link | Hieratic Seal of the Heavenly Spheres | Unlimited | Forbidden |
+| Monster/Link | S:P Little Knight | Unlimited | Forbidden |
 
 ## Generic "Towers"-like monsters
 
@@ -162,6 +164,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Borrel | Monster/Synchro | Borreload Savage Dragon | Unlimited | Forbidden |
 | Borrel | Monster/Link | Borrelend Dragon | Unlimited | Forbidden |
 | Borrel | Monster/Link | Borrelsword Dragon | Unlimited | Forbidden |
+| Branded | Monster/Effect | Blazing Cartesia, the Virtuous | Unlimited | Limited |
 | Branded | Monster/Fusion | Alba-Lenatus the Abyss Dragon | Unlimited | Forbidden |
 | Branded | Monster/Fusion | Mirrorjade the Iceblade Dragon | Unlimited | Forbidden |
 | Branded | Spell | Branded Fusion | Unlimited | Semi-Limited |
@@ -182,6 +185,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Dark World | Monster/Fusion | Colorless, Chaos King of Dark World | Unlimited | Forbidden |
 | Dark World | Monster/Fusion | Grapha, Dragon Overlord of Dark World | Unlimited | Forbidden |
 | Darklord | Monster/Fusion | The First Darklord | Unlimited | Limited |
+| Despia | Monster/Effect | Aluber the Jester of Despia | Unlimited | Limited |
 | Dinosaur | Monster/Effect | Ultimate Conductor Tyranno | Unlimited | Forbidden |
 | Dogmatika | Monster/Ritual | Dogmatika Alba Zoa | Unlimited | Forbidden |
 | Drytron | Spell | Drytron Nova | Unlimited | Forbidden |
@@ -295,6 +299,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Xyz | Number 39: Utopia Double | Unlimited | Forbidden |
 | Monster/Xyz | Number 89: Diablosis the Mind Hacker | Unlimited | Forbidden |
 | Monster/Xyz | Number 100: Numeron Dragon | Unlimited | Forbidden |
+| Monster/Xyz | Super Starslayer TY-PHON – Sky Crisis | Unlimited | Forbidden |
 | Monster/Link | Update Jammer | Unlimited | Forbidden |
 | Spell | Ultimate Slayer | Unlimited | Forbidden |
 
