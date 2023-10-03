@@ -24,6 +24,7 @@ Your chosen Character is public even before you activate your Skill, so it will 
 * All [Generic Skills](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#generic-skills)
 * [Adventure Awaits!](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#adventure-awaits)
 * [A New Life - Galatea](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#a-new-life---galatea)
+* [The Hero's Journey](https://github.com/juliorkm/EDOPro-Custom-Skills/wiki/Custom-Skills#the-heros-journey)
 
 ***
 
