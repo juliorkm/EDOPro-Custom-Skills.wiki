@@ -167,7 +167,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Branded | Monster/Effect | Blazing Cartesia, the Virtuous | Unlimited | Limited |
 | Branded | Monster/Fusion | Alba-Lenatus the Abyss Dragon | Unlimited | Forbidden |
 | Branded | Monster/Fusion | Mirrorjade the Iceblade Dragon | Unlimited | Forbidden |
-| Branded | Spell | Branded Fusion | Unlimited | Semi-Limited |
+| Branded | Spell | Branded Fusion | Unlimited | Limited |
 | Bystial | Monster/Effect | Bystial Magnamhut | Unlimited | Forbidden |
 | Bystial | Monster/Effect | The Bystial Lubellion | Unlimited | Forbidden |
 | Bystial | Monster/Effect | Bystial Baldrake | Unlimited | Limited |
@@ -186,6 +186,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Dark World | Monster/Fusion | Grapha, Dragon Overlord of Dark World | Unlimited | Forbidden |
 | Darklord | Monster/Fusion | The First Darklord | Unlimited | Limited |
 | Despia | Monster/Effect | Aluber the Jester of Despia | Unlimited | Limited |
+| Despia / Dogmatika | Monster/Effect | Guiding Quem, the Virtuous | Unlimited | Limited |
 | Dinosaur | Monster/Effect | Ultimate Conductor Tyranno | Unlimited | Forbidden |
 | Dogmatika | Monster/Ritual | Dogmatika Alba Zoa | Unlimited | Forbidden |
 | Drytron | Spell | Drytron Nova | Unlimited | Forbidden |
@@ -200,6 +201,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Galaxy | Monster/Effect | Galaxy-Eyes Afterglow Dragon | Unlimited | Forbidden |
 | Galaxy | Monster/Xyz | Number 38: Hope Harbinger Dragon Titanic Galaxy | Unlimited | Forbidden |
 | Galaxy | Monster/Xyz | Number 62: Galaxy-Eyes Prime Photon Dragon | Unlimited | Forbidden |
+| Galaxy | Monster/Xyz | Number C62: Neo Galaxy-Eyes Prime Photon Dragon | Unlimited | Forbidden |
 | Generaider | Monster/Xyz | Laevatein, Generaider Boss of Shadows | Unlimited | Forbidden |
 | Ghoti | Monster/Synchro | Ghoti of the Deep Beyond | Unlimited | Forbidden |
 | Gravekeeper's | Spell | Necrovalley | Unlimited | Forbidden |
@@ -276,7 +278,10 @@ Several changes were made to the list in order to reach a more friendly environm
 | Swordsoul | Monster/Effect | Swordsoul of Mo Ye | Unlimited | Forbidden |
 | Swordsoul | Monster/Effect | Swordsoul Strategist Longyuan | Unlimited | Forbidden |
 | Swordsoul | Monster/Synchro | Swordsoul Supreme Sovereign - Chengying | Unlimited | Forbidden |
-| Tearlaments | Monster/Effect | Tearlaments Reinoheart | Unlimited | Forbidden |
+| Tearlaments | Monster/Effect | Tearlaments Reinoheart | Unlimited | Limited |
+| Tearlaments | Monster/Fusion | Tearlaments Kaleido-Heart | Unlimited | Limited |
+| Tearlaments | Spell | Tearlaments Grief | Unlimited | Limited |
+| Tearlaments | Spell | Primeval Planet Perlereino | Unlimited | Limited |
 | Therion | Monster/Effect | Therion "King" Regulus | Unlimited | Forbidden |
 | Train | Monster/Xyz | Superdreadnought Rail Cannon Juggernaut Liebe | Unlimited | Forbidden |
 | Traptrix | Monster/Link | Traptrix Sera | Unlimited | Forbidden |
