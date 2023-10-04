@@ -123,6 +123,7 @@ Several changes were made to the list in order to reach a more friendly environm
 |---|---|---|---|
 | Monster/Ritual | Blue-Eyes Chaos MAX Dragon | Unlimited | Forbidden |
 | Monster/Synchro | Blackwing Full Armor Master | Unlimited | Forbidden |
+| Monster/Synchro | Chaos Angel | Unlimited | Forbidden |
 | Monster/Synchro | Geomathmech Final Sigma | Unlimited | Forbidden |
 | Monster/Synchro | Psychic End Punisher | Unlimited | Forbidden |
 | Monster/Xyz | Number 59: Crooked Cook | Unlimited | Forbidden |
@@ -228,6 +229,10 @@ Several changes were made to the list in order to reach a more friendly environm
 | Lyrilusc | Spell | Lyrilusc - Bird Call | Unlimited | Limited |
 | Machina | Monster/Effect | Machina Citadel | Unlimited | Forbidden |
 | Madolche | Monster/Xyz | Madolche Queen Tiramisu | Unlimited | Forbidden |
+| Mannadium | Monster/Effect | Mannadium Fearless | Unlimited | Semi-Limited |
+| Mannadium | Monster/Effect | Mannadium Meek | Unlimited | Semi-Limited |
+| Mannadium | Monster/Effect | Mannadium Torrid | Unlimited | Limited |
+| Mannadium | Monster/Synchro | Mannadium Trisukta | Unlimited | Forbidden |
 | Marincess | Monster/Link | Marincess Crystal Heart | Unlimited | Forbidden |
 | Mathmech | Monster/Effect | Mathmech Circular | Limited | Forbidden |
 | Mathmech | Monster/Synchro | Geomathmech Final Sigma | Limited | Forbidden |
@@ -260,6 +265,8 @@ Several changes were made to the list in order to reach a more friendly environm
 | Salamangreat | Monster/Fusion | Salamangreat Violet Chimera | Unlimited | Forbidden |
 | Salamangreat | Monster/Xyz | Salamangreat Miragestallio | Unlimited | Forbidden |
 | Salamangreat | Spell | Salamangreat Circle | Unlimited | Limited |
+| Scareclaw | Monster/Link | Scareclaw Tri-Heart | Unlimited | Limited |
+| Scareclaw | Spell | Scareclaw Arrival | Unlimited | Limited |
 | Scrap | Monster/Link | Scrap Wyvern | Unlimited | Forbidden |
 | Shaddoll | Monster/Fusion | El Shaddoll Winda | Unlimited | Forbidden |
 | Sky Striker | Spell | Sky Striker Mecha Modules - Multirole | Unlimited | Forbidden |
