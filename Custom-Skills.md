@@ -296,10 +296,10 @@ Some decks that can easily summon multiple WIND monsters:
 * [Lyrilusc](https://yugipedia.com/wiki/Lyrilusc)
 * [Yosenju](https://yugipedia.com/wiki/Yosenju)
 
-## Overlay Rebuilding
+## Overlay Network Rebuilder
 
-![Overlay Rebuilding](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360007515.jpg)
-> If you control no monsters, Special Summon 1 Xyz Monster from your GY that wasn't sent there this turn and attach 1 monster from your GY to that monster as material. Then you can Special Summon from your Extra Deck, 1 monster with the same Type as that monster you summoned but 1 Rank higher, by using it as material. (This is treated as an Xyz Summon. Transfer its materials to the Summoned monster.) This Skill can only be used if you begin the Duel with an Extra Deck that contains no monsters other than Xyz Monsters. This Skill can only be used once per Duel.
+![Overlay Network Rebuilder](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360007515.jpg)
+> If your opponent controls more monsters than you do, Special Summon 1 Xyz Monster from your GY that wasn't sent there this turn and attach 1 monster from your GY to that monster as material. Then you can Special Summon from your Extra Deck, 1 monster with the same Type as that monster you summoned but 1 Rank higher, by using it as material. (This is treated as an Xyz Summon. Transfer its materials to the Summoned monster.) This Skill can only be used if you begin the Duel with an Extra Deck that contains at least 12 Xyz Monsters. This Skill can only be used once per Duel.
 
 This Skill is aimed at Xyz-centric decks. This Skill works as a comeback ability after having you board cleared, but also doubles as a rank-up that can help Xyz strategies that have themed rank-ups. It also gives access to high rank Xyz Monsters that some decks would otherwise be unable to summon.
 
