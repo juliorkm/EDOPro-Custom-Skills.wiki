@@ -20,9 +20,9 @@ Some decks that could benefit from this:
 
 ***
 
-## Destiny Draw
-![Destiny Draw](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000008.jpg)
-> At the beginning of the Duel, choose 1 card in your Deck. Can be used after you take 4000 or more damage. Before conducting your normal draw, add 1 card with the chosen card's name from your Deck to the top of your Deck. This Skill can only be used once per Duel.
+## Chosen Future
+![Chosen Future](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000008.jpg)
+> At the beginning of the Duel, choose 1 card in your Deck. Can be used after you take 2000 or more damage. Before conducting your normal draw, add 1 card with the chosen card's name from your Deck to the top of your Deck. This Skill can only be used once per Duel.
 
 This Skill automatically reveals itself before the game begins, meaning it lacks the surprise factor. Useful for decks that have a specific card that can help them turn the tide of a duel in most situations, but you can't change your choice mid-duel.
 
