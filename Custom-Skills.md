@@ -112,7 +112,7 @@ Decks that have numerous Spells/Traps that mention the same monster:
 ![Master of Tokens!](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360001517.jpg)
 > If you control no monsters, or control a Token, reveal 1 card in your hand that mentions a Token's name, then Set from your Deck 1 "Token" Spell/Trap or 1 Spell/Trap that mentions a Token's name, with a different name from the revealed card. Then, place the revealed card on the top of the Deck. Until the end of the turn, you cannot Special Summon monsters from the Extra Deck unless you control a Token. This Skill can only be used once per Duel.
 
-This Skill was primarily designed to help [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series)) decks. With the banning of [Rite of Aramesir](https://yugipedia.com/wiki/Rite_of_Aramesir), Adventurer Token decks can't search [Fateful Adventure](https://yugipedia.com/wiki/Fateful_Adventure) with [Water Enchantress of the Temple](https://yugipedia.com/wiki/Water_Enchantress_of_the_Temple) and rely on [Curse of Aramatir](https://yugipedia.com/wiki/Curse_of_Aramatir) as their only Token generator. This Skill allows them to consistently have access to at least 1 of those Spells.
+This Skill was primarily designed to help [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series)) decks. With the banning of [Rite of Aramesir](https://yugipedia.com/wiki/Rite_of_Aramesir), Adventurer Token decks can't search [Fateful Adventure](https://yugipedia.com/wiki/Fateful_Adventure) with [Water Enchantress of the Temple](https://yugipedia.com/wiki/Water_Enchantress_of_the_Temple), and rely on [Curse of Aramatir](https://yugipedia.com/wiki/Curse_of_Aramatir) as their only Token generator. This Skill allows them to consistently have access to at least 1 of those Spells.
 
 Decks that have numerous Spells/Traps that mention Tokens:
 | Archetype | Spells/Traps that mention Tokens | Monsters that mention Tokens |
@@ -120,8 +120,22 @@ Decks that have numerous Spells/Traps that mention Tokens:
 | [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series))| All of them | All of them |
 | [Mecha Phantom Beast](https://yugipedia.com/wiki/Mecha_Phantom_Beast)| All of them, except [Sonic Boom](https://yugipedia.com/wiki/Sonic_Boom) | All of them |
 | [Dual Avatar](https://yugipedia.com/wiki/Dual_Avatar)| [Dual Avatar Invitation](https://yugipedia.com/wiki/Dual_Avatar_Invitation)<br>[Perfect Sync - A-Un](https://yugipedia.com/wiki/Perfect_Sync_-_A-Un)<br>[Dual Avatar Return](https://yugipedia.com/wiki/Dual_Avatar_Return) | - |
-| [Beetrooper](https://yugipedia.com/wiki/Beetrooper)| [Beetrooper Descent](https://yugipedia.com/wiki/Beetrooper_Descent)<br>[Beetrooper Landing](https://yugipedia.com/wiki/Beetrooper_Landing)<br>[Beetrooper Squad](https://yugipedia.com/wiki/Beetrooper_Squad)<br>[Multiplication of Ants](https://yugipedia.com/wiki/Multiplication_of_Ants) | - |
+| [Beetrooper](https://yugipedia.com/wiki/Beetrooper)| [Beetrooper Descent](https://yugipedia.com/wiki/Beetrooper_Descent)<br>[Beetrooper Landing](https://yugipedia.com/wiki/Beetrooper_Landing)<br>[Beetrooper Squad](https://yugipedia.com/wiki/Beetrooper_Squad) | - |
+| [Insect-type](https://yugipedia.com/wiki/Insect)| [Multiplication of Ants](https://yugipedia.com/wiki/Multiplication_of_Ants)<br>[Worm Bait](https://yugipedia.com/wiki/Worm_Bait) | [Transcicada](https://yugipedia.com/wiki/Transcicada)<br>[Metamorphosed Insect Queen](https://yugipedia.com/wiki/Metamorphosed_Insect_Queen) |
+| [Ogdoadic](https://yugipedia.com/wiki/Ogdoadic)| [Ogdoadic Calling](https://yugipedia.com/wiki/Ogdoadic_Calling)<br>[Ogdoadic Daybreak](https://yugipedia.com/wiki/Ogdoadic_Daybreak) | - |
+| [Reptilianne](https://yugipedia.com/wiki/Reptilianne)| [Reptilianne Recoil](https://yugipedia.com/wiki/Reptilianne_Recoil)<br>[Reptilianne Spawn](https://yugipedia.com/wiki/Reptilianne_Spawn) | - |
 | [Phantasm Spiral](https://yugipedia.com/wiki/Phantasm_Spiral)| [Pacifis, the Phantasm City](https://yugipedia.com/wiki/Pacifis,_the_Phantasm_City)<br>Generic Token generators, such as [One-Time Passcode](https://yugipedia.com/wiki/One-Time_Passcode) | - |
+
+Interesting cards that can be searched:
+| Card type | Card |
+| --- | --- |
+| Normal Spell | [Token Sundae](https://yugipedia.com/wiki/Token_Sundae) |
+| Quick-Play Spell | [Scapegoat](https://yugipedia.com/wiki/Scapegoat) |
+| Field Spell | [Generaider Boss Stage](https://yugipedia.com/wiki/Generaider_Boss_Stage) |
+| Field Spell | [Lair of Darkness](https://yugipedia.com/wiki/Lair_of_Darkness) |
+| Normal Trap | [Oh Tokenbaum!](https://yugipedia.com/wiki/Oh_Tokenbaum!) |
+| Normal Trap | [Ojama Trio](https://yugipedia.com/wiki/Ojama_Trio) |
+| Continuous Trap | [Token Stampede](https://yugipedia.com/wiki/Token_Stampede) |
 
 
 ***
