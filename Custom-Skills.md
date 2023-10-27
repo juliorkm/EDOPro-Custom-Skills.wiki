@@ -50,15 +50,6 @@ Some engines that can benefit from this Skill:
 
 # Specific Skills
 
-## Adventure Awaits!
-
-![Adventure Awaits!](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360001503.jpg)
-> Can only be used at the beginning of the Main Phase of your first turn. Place 1 "[Fateful Adventure](https://yugipedia.com/wiki/Fateful_Adventure)" or 1 "[Curse of Aramatir](https://yugipedia.com/wiki/Curse_of_Aramatir)" to your Spell & Trap Zone from your Deck and return 1 card from your hand to the top of your Deck.
-
-With the banning of [Rite of Aramesir](https://yugipedia.com/wiki/Rite_of_Aramesir), [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series)) decks can't search Fateful Adventure with [Water Enchantress of the Temple](https://yugipedia.com/wiki/Water_Enchantress_of_the_Temple) and rely on Curse of Aramatir as their only Token generator. This Skill allows them to consistently have access to at least 1 of those Spells.
-
-***
-
 ## A New Life - Galatea
 
 ![A New Life - Galatea!](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360001504.jpg)
@@ -113,6 +104,25 @@ Decks that have numerous Spells/Traps that mention the same monster:
 | Phantasm Spiral Dragon | Phantasm Spiral | | Phantasm Spiral Wave<br>Phantasm Spiral Crash<br>Phantasm Spiral Grip<br>Phantasm Spiral Assault |
 | Ruin, Queen of Oblivion<br>Demise, King of Armageddon | Ruin & Demise | Ruin, Supreme Queen of Oblivion<br>Demise, Supreme King of Armageddon | End of the World<br>Breaking of the World<br>Cycle of the World<br>Turning of the World |
 | Eldlich the Golden Lord | Eldlich | Eldlich the Mad Golden Lord | Conquistador of the Golden Land<br>Huaquero of the Golden Land<br>Guardian of the Golden Land<br> |
+
+***
+
+## Master of Tokens
+
+![Master of Tokens!](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360001517.jpg)
+> If you control no monsters, or control a Token, reveal 1 card in your hand that mentions a Token's name, then Set from your Deck 1 "Token" Spell/Trap or 1 Spell/Trap that mentions a Token's name, with a different name from the revealed card. Then, place the revealed card on the top of the Deck. Until the end of the turn, you cannot Special Summon monsters from the Extra Deck unless you control a Token. This Skill can only be used once per Duel.
+
+This Skill was primarily designed to help [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series)) decks. With the banning of [Rite of Aramesir](https://yugipedia.com/wiki/Rite_of_Aramesir), Adventurer Token decks can't search [Fateful Adventure](https://yugipedia.com/wiki/Fateful_Adventure) with [Water Enchantress of the Temple](https://yugipedia.com/wiki/Water_Enchantress_of_the_Temple) and rely on [Curse of Aramatir](https://yugipedia.com/wiki/Curse_of_Aramatir) as their only Token generator. This Skill allows them to consistently have access to at least 1 of those Spells.
+
+Decks that have numerous Spells/Traps that mention Tokens:
+| Archetype | Spells/Traps that mention Tokens | Monsters that mention Tokens |
+| --- | --- | --- |
+| [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series))| All of them | All of them |
+| [Mecha Phantom Beast](https://yugipedia.com/wiki/Mecha_Phantom_Beast)| All of them, except [Sonic Boom](https://yugipedia.com/wiki/Sonic_Boom) | All of them |
+| [Dual Avatar](https://yugipedia.com/wiki/Dual_Avatar)| [Dual Avatar Invitation](https://yugipedia.com/wiki/Dual_Avatar_Invitation)<br>[Perfect Sync - A-Un](https://yugipedia.com/wiki/Perfect_Sync_-_A-Un)<br>[Dual Avatar Return](https://yugipedia.com/wiki/Dual_Avatar_Return) | - |
+| [Beetrooper](https://yugipedia.com/wiki/Beetrooper)| [Beetrooper Descent](https://yugipedia.com/wiki/Beetrooper_Descent)<br>[Beetrooper Landing](https://yugipedia.com/wiki/Beetrooper_Landing)<br>[Beetrooper Squad](https://yugipedia.com/wiki/Beetrooper_Squad)<br>[Multiplication of Ants](https://yugipedia.com/wiki/Multiplication_of_Ants) | - |
+| [Phantasm Spiral](https://yugipedia.com/wiki/Phantasm_Spiral)| [Pacifis, the Phantasm City](https://yugipedia.com/wiki/Pacifis,_the_Phantasm_City)<br>Generic Token generators, such as [One-Time Passcode](https://yugipedia.com/wiki/One-Time_Passcode) | - |
+
 
 ***
 
