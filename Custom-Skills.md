@@ -144,9 +144,9 @@ Interesting cards that can be searched:
 
 ![Ace Investor](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360003509.jpg)
 > You can only activate this Skill after you paid 2000 or more LP. For the rest of this Duel, apply the following Skill.  
-● Once per turn, during your End Phase, gain LP equal to quarter the amount of LP you paid this Duel.
+● Once per turn, during the End Phase, gain LP equal to quarter the amount of LP you paid this Duel.
 
-Useful in decks that pay lots of LP and want the duel to last for multiple turns. The more turns you last after activating, the larger the reward throughout the duel. If you can invest the initial fee as early as turn 1, you'll have recovered all of it by turn 7 and start profiting by turn 9. However, even if the duel doesn't last as long, receiving back a part of your LP investments may already be enough to help you survive an otherwise lost game.
+Useful in decks that pay lots of LP and want the duel to last for multiple turns. The more turns you last after activating, the larger the reward throughout the duel. If you can invest the initial fee as early as turn 1, you'll have recovered 25% at turn 2 (your opponent's first turn), 75% at turn 4 (their second turn) and start profiting at turn 6 (their third turn). However, even if the duel doesn't last as long, receiving back a part of your LP investments may already be enough to help you survive an otherwise lost game.
 
 Some decks that could benefit from this Skill:
 * [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra_(series)), especially due to [Sun God Unification](https://yugipedia.com/wiki/Sun_God_Unification)'s effect to pay all of your LP but the last 100 and then tribute Ra to recover all the LP paid. The payment will still count for Ace Investor's End Phase effect, even though Sun God Unification already recovered all of it
@@ -155,6 +155,11 @@ Some decks that could benefit from this Skill:
 * [Galaxy](https://yugipedia.com/wiki/Galaxy), due to [Numbers Last Hope](https://yugipedia.com/wiki/Numbers_Last_Hope) paying half your LP, [Galaxy Trance](https://yugipedia.com/wiki/Galaxy_Trance) paying 2000 LP and [Photon Hand](https://yugipedia.com/wiki/Photon_Hand) paying 1000 LP
 * [HERO](https://yugipedia.com/wiki/HERO), due to [A Hero Lives](https://yugipedia.com/wiki/A_Hero_Lives) paying half your LP and [Instant Contact](https://yugipedia.com/wiki/Instant_Contact) paying 1000 LP
 * [Ruin & Demise](https://yugipedia.com/wiki/Ruin_%26_Demise), due to both [Demise, King of Armageddon](https://yugipedia.com/wiki/Demise,_King_of_Armageddon) and [Demise, Supreme King of Armageddon](https://yugipedia.com/wiki/Demise,_Supreme_King_of_Armageddon) paying 2000 LP for their effects
+
+Some good cards that can synergize with this Skill:
+* [Ultra Polymerization](https://yugipedia.com/wiki/Ultra_Polymerization) easily fulfills the initial payment, specially when searched by [Darlingtonia Cobra](https://yugipedia.com/wiki/Predaplant_Darlingtonia_Cobra) and [Ophrys Scorpio](https://yugipedia.com/wiki/Predaplant_Ophrys_Scorpio)
+* [Solemn](https://yugipedia.com/wiki/Solemn) Counter Traps become much better since you can always refill part of their costs
+* [Aromaseraphy Sweet Marjoram](https://yugipedia.com/wiki/Aromaseraphy_Sweet_Marjoram) and [Dried Winds](https://yugipedia.com/wiki/Dried_Winds) are a nice engine that can make use of the recurrent LP gain, specially during opponent's End Phase
 
 ***
 
