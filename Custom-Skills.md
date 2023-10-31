@@ -278,9 +278,9 @@ Useful both for recycling important monsters and for gaining a "free" monster on
 
 ***
 
-## Overload
+## Gaia Power Overload
 
-![Overload](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360004505.jpg)
+![Gaia Power Overload](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360004505.jpg)
 > Once per turn, you can choose 1 EARTH Monster you control. It gains the following effects based on the number of EARTH monsters you currently control, but destroy it during the End Phase of the next turn.  
 ● 1+: If this card attacks a Defense Position monster, inflict piercing battle damage to your opponent.  
 ● 3+: This card gains 300 ATK/DEF for each EARTH monster you control.  
