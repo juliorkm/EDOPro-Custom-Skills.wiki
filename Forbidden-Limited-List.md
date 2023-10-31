@@ -132,6 +132,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Monster/Link | Mekk-Knight Crusadia Avramax | Unlimited | Forbidden |
 | Monster/Link | The Arrival Cyberse @Ignister | Unlimited | Forbidden |
 | Monster/Link | Giant Beetrooper Invincible Atlas | Unlimited | Limited |
+| Monster/Link | Gouki The Powerload Ogre | Unlimited | Forbidden |
 
 ## Generic Turn Skips
 
@@ -205,6 +206,8 @@ Several changes were made to the list in order to reach a more friendly environm
 | Galaxy | Monster/Xyz | Number C62: Neo Galaxy-Eyes Prime Photon Dragon | Unlimited | Forbidden |
 | Generaider | Monster/Xyz | Laevatein, Generaider Boss of Shadows | Unlimited | Forbidden |
 | Ghoti | Monster/Synchro | Ghoti of the Deep Beyond | Unlimited | Forbidden |
+| Gold Pride | Monster/Fusion | Gold Pride - Pin Baller | Unlimited | Forbidden |
+| Gouki | Monster/Link | Gouki The Powerload Ogre | Unlimited | Forbidden |
 | Gravekeeper's | Spell | Necrovalley | Unlimited | Forbidden |
 | Harpie | Trap | Harpie's Feather Storm | Unlimited | Forbidden |
 | HERO | Monster/Effect | Destiny HERO - Plasma | Unlimited | Forbidden |
