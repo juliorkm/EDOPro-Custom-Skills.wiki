@@ -6,11 +6,11 @@ There are currently 16 Custom Skills. Skills are split between Generic and Speci
 
 # Generic Skills
 
-## The Tie That Binds
-![The Tie That Binds](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000007.jpg)
-> Until the end of your turn, the ATK of all face-up monsters on your field increases by the number of monsters on your field x100. This Skill can only be used once per turn.
+## The Tie of Unity
+![The Tie of Unity](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000007.jpg)
+> If you control 2 or more monsters with different names, all face-up monsters you control gain ATK equal to the number of monsters you control with different names x 100, until the end of this turn. This Skill can only be used once per turn.
 
-Useful for any deck, but especially strong in decks that can put multiple monsters on the field. If you only control 2 monsters, they'll gain 200 ATK each for a total of 400 bonus damage. But if you control 6 monsters, they'll gain 600 ATK each for a total of 3600 bonus damage.
+Useful for any deck, but especially strong in decks that can put multiple monsters on the field. If you only control 2 different monsters, they'll gain 200 ATK each for a total of 400 bonus damage. But if you control 6 different monsters, they'll gain 600 ATK each for a total of 3600 bonus damage.
 
 Some decks that could benefit from this:
 * [Fur Hire](https://yugipedia.com/wiki/Fur_Hire)
@@ -22,7 +22,7 @@ Some decks that could benefit from this:
 
 ## Chosen Future
 ![Chosen Future](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000008.jpg)
-> At the beginning of the Duel, choose 1 card in your Deck. Can be used after you take 2000 or more damage. Before conducting your normal draw, add 1 card with the chosen card's name from your Deck to the top of your Deck. This Skill can only be used once per Duel.
+> At the beginning of the Duel, choose 1 card in your Deck. Can be used after you take 2000 or more damage. During your Draw Phase, before you draw, you can place 1 card with the chosen card's name from your Deck on the top of your Deck. This Skill can only be used once per Duel.
 
 This Skill automatically reveals itself before the game begins, meaning it lacks the surprise factor. Useful for decks that have a specific card that can help them turn the tide of a duel in most situations, but you can't change your choice mid-duel.
 
