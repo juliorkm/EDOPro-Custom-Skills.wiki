@@ -12,11 +12,14 @@ There are currently 16 Custom Skills. Skills are split between Generic and Speci
 
 Useful for any deck, but especially strong in decks that can put multiple monsters on the field. If you only control 2 different monsters, they'll gain 200 ATK each for a total of 400 bonus damage. But if you control 6 different monsters, they'll gain 600 ATK each for a total of 3600 bonus damage.
 
-Some decks that could benefit from this:
+<details>
+<summary>Some decks that could benefit from this:</summary>
+
 * [Fur Hire](https://yugipedia.com/wiki/Fur_Hire)
 * [Krawler](https://yugipedia.com/wiki/Krawler)
 * [Blackwing](https://yugipedia.com/wiki/Blackwing)
 * [Watt](https://yugipedia.com/wiki/Watt)
+</details>
 
 ***
 
@@ -26,13 +29,16 @@ Some decks that could benefit from this:
 
 This Skill automatically reveals itself before the game begins, meaning it lacks the surprise factor. Useful for decks that have a specific card that can help them turn the tide of a duel in most situations, but you can't change your choice mid-duel.
 
-Some cards that can work as good targets for this Skill:
+<details>
+<summary>Some cards that can work as good targets for this Skill:</summary>
+
 * [Monster Reborn](https://yugipedia.com/wiki/Monster_Reborn)
 * [Palladium Oracle Mahad](https://yugipedia.com/wiki/Palladium_Oracle_Mahad)
 * Any "[Fortune Fairy](https://yugipedia.com/wiki/Fortune_Fairy)" monster
 * [Rank-Up-Magic - The Seventh One](https://yugipedia.com/wiki/Rank-Up-Magic_-_The_Seventh_One)
 * [Barian's Chaos Draw](https://yugipedia.com/wiki/Barian's_Chaos_Draw)
 * [Shining Draw](https://yugipedia.com/wiki/Shining_Draw)
+</details>
 
 ## Card Recycler
 ![Card Recycler](https://raw.githubusercontent.com/juliorkm/EDOPro-Custom-Skills-pics/main/360000013.jpg)
@@ -40,11 +46,14 @@ Some cards that can work as good targets for this Skill:
 
 This Skill is useful for fixing hands by swapping an undesirable card for a new draw. It's especially useful in decks that play cards that require a specific card to be in the Deck, instead of in your hand. Since it can't be used in the first 2 turns of the duel, you can't rely on it for fixing your starting hand, but you can use it to swap an undesirable search in a previous turn for a draw.
 
-Some engines that can benefit from this Skill:
+<details>
+<summary>Some engines that can benefit from this Skill:</summary>
+
 * Predaplant engine, since drawing [Predaplant Darlingtonia Cobra](https://yugipedia.com/wiki/Predaplant_Darlingtonia_Cobra) disables [Predaplant Ophrys Scorpio](https://yugipedia.com/wiki/Predaplant_Ophrys_Scorpio)'s effect to summon Cobra from Deck.
 * Assault Mode engine, since drawing [Assault Mode Activate](https://yugipedia.com/wiki/Assault_Mode_Activate) will stop you from using [Assault Beast](https://yugipedia.com/wiki/Assault_Beast)'s effect to discard itself, making it harder to use [Psi-Reflector](https://yugipedia.com/wiki/Psi-Reflector)'s effect to revive it.
 * [Genex Undine](https://yugipedia.com/wiki/Genex_Undine), since drawing [Genex Controller](https://yugipedia.com/wiki/Genex_Controller) stops you from using Undine's effect to send a WATER monster from Deck to GY.
 * Cards that search a specific card, such as [Salamangreat Balelynx](https://yugipedia.com/wiki/Salamangreat_Balelynx) searching [Salamangreat Sanctuary](https://yugipedia.com/wiki/Salamangreat_Sanctuary) or [Scareclaw Light-Heart](https://yugipedia.com/wiki/Scareclaw_Light-Heart) searching [Primitive Planet Reichphobia](https://yugipedia.com/wiki/Primitive_Planet_Reichphobia), since you can return those cards to the Deck in the following turn to draw a card, as you'll likely be able to search them again anyway.
+</details>
 
 ***
 
@@ -64,17 +73,23 @@ A Skill based around the characters Girsu and Galatea, from [World Legacy lore](
 
 When revealing a "World Legacy" monster, you gain a completely new card that functions as if it was part of your deck. This card revives interacts with "Girsu" monsters, becoming a recurrent Level 1 every turn that can be used for Link Summons or as fodder for effects like [Linkuriboh](https://yugipedia.com/wiki/Linkuriboh)'s revive effect.
 
-Cards that count as "Girsu" monsters:
+<details>
+<summary>Cards that count as "Girsu" monsters:</summary>
+
 * [Girsu, the Orcust Mekk-Knight](https://yugipedia.com/wiki/Girsu,_the_Orcust_Mekk-Knight), a Level 4 DARK Machine Effect Monster
 * [Ningirsu the World Chalice Warrior](https://yugipedia.com/wiki/Ningirsu_the_World_Chalice_Warrior), a generic Link-3 EARTH Warrior Link Monster
 * [Longirsu, the Orcust Orchestrator](https://yugipedia.com/wiki/Longirsu,_the_Orcust_Orchestrator), an archetype-specific Link-3 DARK Machine Link Monster
 * [Dingirsu, the Orcust of the Evening Star](https://yugipedia.com/wiki/Dingirsu,_the_Orcust_of_the_Evening_Star), a generic Rank 8 DARK Machine Xyz Monster, that can also be summoned on top of any "Orcust" Link Monster
+</details>
 
-Decks that can make good use of this Skill:
+<details>
+<summary>Decks that can make good use of this Skill:</summary>
+
 * [Mekk-Knight](https://yugipedia.com/wiki/Mekk-Knight): This Skill plays a similar role to [Girsu, the Orcust Mekk-Knight](https://yugipedia.com/wiki/Girsu,_the_Orcust_Mekk-Knight), allowing you to guarantee that the opponent controls a card to facilitate the summons of your Mekk-Knights by simply having 2 Spells/Traps of the theme.
 * [Orcust](https://yugipedia.com/wiki/Orcust): This Skill can be used to add a material for the Orcust Link Monsters, and then revive it during the End Phase to buff either Longirsu or Dingirsu.
 * [World Legacy](https://yugipedia.com/wiki/World_Legacy): This Skill can be used in order to create Galatea and use her as either material for a Link-1 or to pay the cost of [World Legacy Landmark](https://yugipedia.com/wiki/World_Legacy_Landmark). She also facilitates the summon of [Lib the World Key Blademaster](https://yugipedia.com/wiki/Lib_the_World_Key_Blademaster), as Galatea counts as a "World Legacy" monster in your GY.
 * [World Chalice](https://yugipedia.com/wiki/World_Chalice): This Skill is situational in this deck, but can be used to trade the ability to go into Link-4s and generic Link-3s for a turn in exchange for a Token that can be used as tribute fodder for [World Legacy - "World Chalice"](https://yugipedia.com/wiki/World_Legacy_-_%22World_Chalice%22) in order to begin comboes.
+</details>
 
 ***
 
@@ -85,7 +100,9 @@ Decks that can make good use of this Skill:
 
 This Skill is designed specifically for decks that are designed around a specific Main Deck monster, with much of their support being Spells/Traps that mention said monster. Despite not doing anything in the first 2 turns of the duel, this Skill greatly improves consistency of such decks in the long run. Do note that you need to have your deck's hero in Deck AND have 3 different copies of its Spells/Traps still in Deck to activate this Skill.
 
-Decks that have numerous Spells/Traps that mention the same monster:
+<details>
+<summary>Decks that have numerous Spells/Traps that mention the same monster:</summary>
+
 | Hero Monster | Archetypes | Some monsters that mention the Hero Monster | Some Spells/Traps that can be added |
 |---|---|---|---|
 | Fallen of Albaz | Branded<br>Despia<br>Dogmatika<br>Springans | Albaz Dragons<br>Blazing Cartesia, the Virtuous<br>Despian Quaeritis<br>Springans Merrymaker | Branded Fusion<br>Branded in White<br>Branded in High Spirits<br>Branded in Red<br>Nadir Servant<br>Dogmatika Encounter<br>Decisive Battle of Golgonda<br>Springans Blast! |
@@ -104,6 +121,7 @@ Decks that have numerous Spells/Traps that mention the same monster:
 | Phantasm Spiral Dragon | Phantasm Spiral | | Phantasm Spiral Wave<br>Phantasm Spiral Crash<br>Phantasm Spiral Grip<br>Phantasm Spiral Assault |
 | Ruin, Queen of Oblivion<br>Demise, King of Armageddon | Ruin & Demise | Ruin, Supreme Queen of Oblivion<br>Demise, Supreme King of Armageddon | End of the World<br>Breaking of the World<br>Cycle of the World<br>Turning of the World |
 | Eldlich the Golden Lord | Eldlich | Eldlich the Mad Golden Lord | Conquistador of the Golden Land<br>Huaquero of the Golden Land<br>Guardian of the Golden Land<br> |
+</details>
 
 ***
 
@@ -114,7 +132,9 @@ Decks that have numerous Spells/Traps that mention the same monster:
 
 This Skill was primarily designed to help [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series)) decks. With the banning of [Rite of Aramesir](https://yugipedia.com/wiki/Rite_of_Aramesir), Adventurer Token decks can't search [Fateful Adventure](https://yugipedia.com/wiki/Fateful_Adventure) with [Water Enchantress of the Temple](https://yugipedia.com/wiki/Water_Enchantress_of_the_Temple), and rely on [Curse of Aramatir](https://yugipedia.com/wiki/Curse_of_Aramatir) as their only Token generator. This Skill allows them to consistently have access to at least 1 of those Spells.
 
-Decks that have numerous Spells/Traps that mention Tokens:
+<details>
+<summary>Decks that have numerous Spells/Traps that mention Tokens:</summary>
+
 | Archetype | Spells/Traps that mention Tokens | Monsters that mention Tokens |
 | --- | --- | --- |
 | [Adventurer Token](https://yugipedia.com/wiki/Adventurer_Token_(series))| All of them | All of them |
@@ -125,8 +145,11 @@ Decks that have numerous Spells/Traps that mention Tokens:
 | [Ogdoadic](https://yugipedia.com/wiki/Ogdoadic)| [Ogdoadic Calling](https://yugipedia.com/wiki/Ogdoadic_Calling)<br>[Ogdoadic Daybreak](https://yugipedia.com/wiki/Ogdoadic_Daybreak) | - |
 | [Reptilianne](https://yugipedia.com/wiki/Reptilianne)| [Reptilianne Recoil](https://yugipedia.com/wiki/Reptilianne_Recoil)<br>[Reptilianne Spawn](https://yugipedia.com/wiki/Reptilianne_Spawn) | - |
 | [Phantasm Spiral](https://yugipedia.com/wiki/Phantasm_Spiral)| [Pacifis, the Phantasm City](https://yugipedia.com/wiki/Pacifis,_the_Phantasm_City)<br>Generic Token generators, such as [One-Time Passcode](https://yugipedia.com/wiki/One-Time_Passcode) | - |
+</details>
 
-Interesting cards that can be searched:
+<details>
+<summary>Interesting cards that can be searched:</summary>
+
 | Card type | Card |
 | --- | --- |
 | Normal Spell | [Token Sundae](https://yugipedia.com/wiki/Token_Sundae) |
@@ -136,6 +159,7 @@ Interesting cards that can be searched:
 | Normal Trap | [Oh Tokenbaum!](https://yugipedia.com/wiki/Oh_Tokenbaum!) |
 | Normal Trap | [Ojama Trio](https://yugipedia.com/wiki/Ojama_Trio) |
 | Continuous Trap | [Token Stampede](https://yugipedia.com/wiki/Token_Stampede) |
+</details>
 
 
 ***
@@ -148,18 +172,24 @@ Interesting cards that can be searched:
 
 Useful in decks that pay lots of LP and want the duel to last for multiple turns. The more turns you last after activating, the larger the reward throughout the duel. If you can invest the initial fee as early as turn 1, you'll have recovered 25% at turn 2 (your opponent's first turn), 75% at turn 4 (their second turn) and start profiting at turn 6 (their third turn). However, even if the duel doesn't last as long, receiving back a part of your LP investments may already be enough to help you survive an otherwise lost game.
 
-Some decks that could benefit from this Skill:
+<details>
+<summary>Some decks that could benefit from this Skill:</summary>
+
 * [The Winged Dragon of Ra](https://yugipedia.com/wiki/The_Winged_Dragon_of_Ra_(series)), especially due to [Sun God Unification](https://yugipedia.com/wiki/Sun_God_Unification)'s effect to pay all of your LP but the last 100 and then tribute Ra to recover all the LP paid. The payment will still count for Ace Investor's End Phase effect, even though Sun God Unification already recovered all of it
 * [Counter Fairy](https://yugipedia.com/wiki/Counter_Fairy), since the deck relies on powerful Counter Traps with high LP costs like the [Solemn](https://yugipedia.com/wiki/Solemn) series
 * [Vampire](https://yugipedia.com/wiki/Vampire), since most monsters pay LP to activate their effects
 * [Galaxy](https://yugipedia.com/wiki/Galaxy), due to [Numbers Last Hope](https://yugipedia.com/wiki/Numbers_Last_Hope) paying half your LP, [Galaxy Trance](https://yugipedia.com/wiki/Galaxy_Trance) paying 2000 LP and [Photon Hand](https://yugipedia.com/wiki/Photon_Hand) paying 1000 LP
 * [HERO](https://yugipedia.com/wiki/HERO), due to [A Hero Lives](https://yugipedia.com/wiki/A_Hero_Lives) paying half your LP and [Instant Contact](https://yugipedia.com/wiki/Instant_Contact) paying 1000 LP
 * [Ruin & Demise](https://yugipedia.com/wiki/Ruin_%26_Demise), due to both [Demise, King of Armageddon](https://yugipedia.com/wiki/Demise,_King_of_Armageddon) and [Demise, Supreme King of Armageddon](https://yugipedia.com/wiki/Demise,_Supreme_King_of_Armageddon) paying 2000 LP for their effects
+</details>
 
-Some good cards that can synergize with this Skill:
+<details>
+<summary>Some good cards that can synergize with this Skill:</summary>
+
 * [Ultra Polymerization](https://yugipedia.com/wiki/Ultra_Polymerization) easily fulfills the initial payment, specially when searched by [Darlingtonia Cobra](https://yugipedia.com/wiki/Predaplant_Darlingtonia_Cobra) and [Ophrys Scorpio](https://yugipedia.com/wiki/Predaplant_Ophrys_Scorpio)
 * [Solemn](https://yugipedia.com/wiki/Solemn) Counter Traps become much better since you can always refill part of their costs
 * [Aromaseraphy Sweet Marjoram](https://yugipedia.com/wiki/Aromaseraphy_Sweet_Marjoram) and [Dried Winds](https://yugipedia.com/wiki/Dried_Winds) are a nice engine that can make use of the recurrent LP gain, specially during opponent's End Phase
+</details>
 
 ***
 
@@ -170,12 +200,15 @@ Some good cards that can synergize with this Skill:
 
 Only really useful in decks that are purely FIRE attribute. It synergizes particularly well with FIRE decks that can consistently send their own monsters to the GY or Extra Deck via their own card effects.
 
-FIRE decks that can send their own monsters to the GY/Extra Deck include:
+<details>
+<summary>FIRE decks that can send their own monsters to the GY/Extra Deck include:</summary>
+
 * [Igknight](https://yugipedia.com/wiki/Igknight), since most cards include an effect that destroys an "Igknight" card you control
 * [Metalfoes](https://yugipedia.com/wiki/Metalfoes), mostly through their Pendulum Effects that destroy cards you control OR through using your monsters as Fusion Material
 * [Fire King](https://yugipedia.com/wiki/Fire_King), since most cards are designed around destroying your own cards
 * [Laval](https://yugipedia.com/wiki/Laval), through cards like [Molten Conduction Field](https://yugipedia.com/wiki/Molten_Conduction_Field), [Laval Archer](https://yugipedia.com/wiki/Laval_Archer) and [Lavalval Salamander](https://yugipedia.com/wiki/Lavalval_Salamander)
 * [Springans](https://yugipedia.com/wiki/Springans), through cards like [Branded in High Spirits](https://yugipedia.com/wiki/Branded_in_High_Spirits), [Springans Merrymaker](https://yugipedia.com/wiki/Springans_Merrymaker) and [Springans Ship - Exblowrer](https://yugipedia.com/wiki/Springans_Ship_-_Exblowrer)
+</details>
 
 ***
 
@@ -186,7 +219,9 @@ FIRE decks that can send their own monsters to the GY/Extra Deck include:
 
 This Skill gives access to powerful WATER Synchro Monsters to any deck that can summon high level WATER monsters.
 
-Some decks that can easily fulfill this Skill's requirements:
+<details>
+<summary>Some decks that can easily fulfill this Skill's requirements:</summary>
+
 * [Icejade](https://yugipedia.com/wiki/Icejade), through their own high level Main Deck monsters
 * [Gishki](https://yugipedia.com/wiki/Gishki), through any of their Ritual Monsters
 * [Nekroz](https://yugipedia.com/wiki/Nekroz), through most of their Ritual Monsters
@@ -195,8 +230,11 @@ Some decks that can easily fulfill this Skill's requirements:
 * [Ghoti](https://yugipedia.com/wiki/Ghoti), through their Level 6 Main Deck monsters and their Synchro Monsters
 * Most [Synchro](https://yugipedia.com/wiki/Synchro_Monster) decks, as they have access to generic high level WATER Synchro Monsters
 * Any deck that can summon enough monsters for the Contact Fusion of [Trishula, the Dragon of Icy Imprisonment](https://yugipedia.com/wiki/Trishula,_the_Dragon_of_Icy_Imprisonment)
+</details>
 
-Cards that can be summoned using the Scion Tokens as material:
+<details>
+<summary>Cards that can be summoned using the Scion Tokens as material:</summary>
+
 | Materials | Level | Card |
 | --- | --- | --- |
 | Scion of Trishula (4) + Scion of Brionac (2) | 6 | [Arianpos, Serpent of the Ghoti](https://yugipedia.com/wiki/Arianpos,_Serpent_of_the_Ghoti) |
@@ -216,6 +254,7 @@ Cards that can be summoned using the Scion Tokens as material:
 | Scion of Trishula (4) + Scion of Gungnir (3) + Scion of Brionac (2) | 9 | [Trishula, the Dragon of Icy Imprisonment](https://yugipedia.com/wiki/Trishula,_the_Dragon_of_Icy_Imprisonment) |
 
 **Hint:** Banishing all 3 Scion Tokens for the Contact Fusion of Trishula, the Dragon of Icy Imprisonment will allow you to activate its effect, since all materials are originally Dragons.
+</details>
 
 
 ***
@@ -227,12 +266,15 @@ Cards that can be summoned using the Scion Tokens as material:
 
 Useful both for recycling important monsters and for gaining a "free" monster on the field. Some of the Fusions that can be summoned are Tuners, facilitating Synchro Summons. The summoned monster can be either used as Synchro/Xyz/Link material or as a stepping stone for bigger Fusions such as [Starving Venom Predapower Fusion Dragon](https://yugipedia.com/wiki/Starving_Venom_Predapower_Fusion_Dragon).
 
-Some decks that can find use for this Skill:
+<details>
+<summary>Some decks that can find use for this Skill:</summary>
+
 * [Thunder Dragon](https://yugipedia.com/wiki/Thunder_Dragon_(archetype)), gaining access to [Twin-Headed Thunder Dragon](https://yugipedia.com/wiki/Twin-Headed_Thunder_Dragon), which can be used as a stepping stone for [Thunder Dragon Titan](https://yugipedia.com/wiki/Thunder_Dragon_Titan)
 * [Vehicroid](https://yugipedia.com/wiki/Vehicroid), gaining very easy access to [Steam Gyroid](https://yugipedia.com/wiki/Steam_Gyroid), which can be used as a stepping stone for [Super Vehicroid - Mobile Base](https://yugipedia.com/wiki/Super_Vehicroid_-_Mobile_Base)
 * [Zombie](https://yugipedia.com/wiki/Zombie) decks, who can recycle cards like [Mezuki](https://yugipedia.com/wiki/Mezuki) while also gaining access to either the Level 5 Tuner [Sea Monster of Theseus](https://yugipedia.com/wiki/Sea_Monster_of_Theseus), the Level 3 non-Tuner [Zombie Warrior](https://yugipedia.com/wiki/Zombie_Warrior) or the Level 6 non-Tuner [Great Mammoth of Goldfine](https://yugipedia.com/wiki/Great_Mammoth_of_Goldfine)
 * [Dragon](https://yugipedia.com/wiki/Dragon) decks, who can summon [Meteor Black Dragon](https://yugipedia.com/wiki/Meteor_Black_Dragon), a 3500 ATK beatstick that can later be revived by [Return of the Dragon Lords](https://yugipedia.com/wiki/Return_of_the_Dragon_Lords)
 * [Beast](https://yugipedia.com/wiki/Beast) decks, who can summon [Master of Oz](https://yugipedia.com/wiki/Master_of_Oz), a 4200 ATK beatstick that can later be revived by [Ayers Rock Sunrise](https://yugipedia.com/wiki/Ayers_Rock_Sunrise)
+</details>
 
 ***
 
@@ -246,7 +288,9 @@ Some decks that can find use for this Skill:
 
 Useful for any deck that has an EARTH boss monster that could benefit from piercing battle damage, but especially powerful in decks that can summon multiple EARTH monsters.
 
-Some decks that can easily summon multiple EARTH monsters:
+<details>
+<summary>Some decks that can easily summon multiple EARTH monsters:</summary>
+
 * [Krawler](https://yugipedia.com/wiki/Krawler)
 * [Karakuri](https://yugipedia.com/wiki/Karakuri)
 * [Madolche](https://yugipedia.com/wiki/Madolche)
@@ -255,6 +299,7 @@ Some decks that can easily summon multiple EARTH monsters:
 * [Megalith](https://yugipedia.com/wiki/Megalith)
 
 **Hint:** You can use cards like [Super Hippo Carnival](https://yugipedia.com/wiki/Super_Hippo_Carnival) or [Scapegoat](https://yugipedia.com/wiki/Scapegoat) to easily max out on the number of EARTH monsters you control.
+</details>
 
 ***
 
@@ -267,7 +312,9 @@ This Skill is aimed at decks that focus on low Level/Rank monsters, without play
 
 A big weakness of this Skill is that it can be disabled by the opponent if they give you a Level 4 or higher monster, such as a [Kaiju](https://yugipedia.com/wiki/Kaiju), [Lava Golem](https://yugipedia.com/wiki/Lava_Golem) or something traded via [Geonator Transverser](https://yugipedia.com/wiki/Geonator_Transverser).
 
-Some decks that can fulfill this Skill's requirements:
+<details>
+<summary>Some decks that can fulfill this Skill's requirements:</summary>
+
 * [Frog](https://yugipedia.com/wiki/Frog)
 * [Lyrilusc](https://yugipedia.com/wiki/Lyrilusc)
 * [Relinquished](https://yugipedia.com/wiki/Relinquished_(archetype))
@@ -278,6 +325,7 @@ Some decks that can fulfill this Skill's requirements:
 * [Burning Abyss](https://yugipedia.com/wiki/Burning_Abyss), as long as you don't control [Beatrice, Lady of the Eternal](https://yugipedia.com/wiki/Beatrice,_Lady_of_the_Eternal) or a Link Monster
 
 **Hint:** If you control multiple Rank 4+ monsters, you can use them to Xyz Summon [Number F0: Utopic Future](https://yugipedia.com/wiki/Number_F0:_Utopic_Future), which counts as a Rank 1.
+</details>
 
 ***
 
@@ -288,12 +336,15 @@ Some decks that can fulfill this Skill's requirements:
 
 This Skill is useful in decks that consistently banish their own LIGHT and/or DARK monsters, serving as recovery for the following turns.
 
-Some decks that could benefit from this Skill:
+<details>
+<summary>Some decks that could benefit from this Skill:</summary>
+
 * [Thunder Dragon](https://yugipedia.com/wiki/Thunder_Dragon_(archetype))
 * [Chaos](https://yugipedia.com/wiki/Chaos)
 * [Kozmo](https://yugipedia.com/wiki/Kozmo)
 * [The Phantom Knights](https://yugipedia.com/wiki/The_Phantom_Knights)
 * [Skull Servant](https://yugipedia.com/wiki/Wight)
+</details>
 
 ***
 
@@ -304,12 +355,15 @@ Some decks that could benefit from this Skill:
 
 This Skill is aimed at decks focused on Flip monsters or monsters with Flip-like effects. While a weaker version of [Ghostrick Scare](https://yugipedia.com/wiki/Ghostrick_Scare), this gives many Flip decks the ability of activating their Flip effects during the same turn their monsters were Set.
 
-Some decks that can make good use of this Skill and ignore its Attribute limitation:
+<details>
+<summary>Some decks that can make good use of this Skill and ignore its Attribute limitation:</summary>
+
 * [Ghostrick](https://yugipedia.com/wiki/Ghostrick), as they're all DARK
 * [Krawler](https://yugipedia.com/wiki/Krawler), as they're all EARTH
 * [Worm](https://yugipedia.com/wiki/Worm), as they're all LIGHT
 * [Tindangle](https://yugipedia.com/wiki/Tindangle), as they're all DARK
 * [Penguin](https://yugipedia.com/wiki/Penguin), as they're all WATER
+</details>
 
 ## Breath of the Stormwinds
 
@@ -318,12 +372,15 @@ Some decks that can make good use of this Skill and ignore its Attribute limitat
 
 This Skill is aimed at WIND-centric decks, or decks with a particularly high number of WIND monsters. Particularly strong against decks with lots of Spells/Traps, especially since the Skill can't be responded to. Also strong in decks that have Spells/Traps that benefit from being bounced back to the hand, such as [Fire Formation - Tenki](https://yugipedia.com/wiki/Fire_Formation_-_Tenki) or [Fiendish Chain](https://yugipedia.com/wiki/Fiendish_Chain).
 
-Some decks that can easily summon multiple WIND monsters:
+<details>
+<summary>Some decks that can easily summon multiple WIND monsters:</summary>
+
 * [Harpie](https://yugipedia.com/wiki/Harpie)
 * [Battlewasp](https://yugipedia.com/wiki/Battlewasp)
 * [Speedroid](https://yugipedia.com/wiki/Speedroid)
 * [Lyrilusc](https://yugipedia.com/wiki/Lyrilusc)
 * [Yosenju](https://yugipedia.com/wiki/Yosenju)
+</details>
 
 ## Overlay Network Rebuilder
 
@@ -332,18 +389,24 @@ Some decks that can easily summon multiple WIND monsters:
 
 This Skill is aimed at Xyz-centric decks. This Skill works as a comeback ability after having you board cleared, but also doubles as a rank-up that can help Xyz strategies that have themed rank-ups. It also gives access to high rank Xyz Monsters that some decks would otherwise be unable to summon.
 
-Some decks that can easily be played with only Xyz Monsters in their Extra Deck:
+<details>
+<summary>Some decks that can easily be played with only Xyz Monsters in their Extra Deck:</summary>
+
 * [Onomat](https://yugipedia.com/wiki/Onomat) / [Utopia](https://yugipedia.com/wiki/Utopia), which can rank-up into [Number C39](https://yugipedia.com/wiki/Number_C39) monsters
 * [Shark](https://yugipedia.com/wiki/Shark_(series)), which can rank-up into other Shark monsters
 * [Gunkan](https://yugipedia.com/wiki/Gunkan), which can rank-up into either [Gunkan Suship Uni-class Super-Dreadnought](https://yugipedia.com/wiki/Gunkan_Suship_Uni-class_Super-Dreadnought) or [N.As.H. Knight](https://yugipedia.com/wiki/N.As.H._Knight)
 * [Battlin' Boxer](https://yugipedia.com/wiki/Battlin'_Boxer), which can rank-up into its [Number C](https://yugipedia.com/wiki/Number_C) monsters
 * [Bujin](https://yugipedia.com/wiki/Bujin), which can rank-up into [Valiant Shark Lancer](https://yugipedia.com/wiki/Valiant_Shark_Lancer)
 * [Time Thief](https://yugipedia.com/wiki/Time_Thief)
+</details>
 
-Some generic rank-up targets that could be interesting:
+<details>
+<summary>Some generic rank-up targets that could be interesting:</summary>
+
 | Materials | Xyz Monster to be summoned | Type | Potential Rank-Up target | Observation |
 | --- | --- | --- | --- | --- |
 | 2 Level 3 monsters | [Number 71: Rebarian Shark](https://yugipedia.com/wiki/Number_71:_Rebarian_Shark) | Dragon | [Evilswarm Ophion](https://yugipedia.com/wiki/Evilswarm_Ophion) | |
 | 2 Level 3 monsters | [Dante, Traveler of the Burning Abyss](https://yugipedia.com/wiki/Dante,_Traveler_of_the_Burning_Abyss) | Warrior | [Stellarknight Triverr](https://yugipedia.com/wiki/Stellarknight_Triverr) | |
 | 2 Level 4 monsters | [Number 70: Malevolent Sin](https://yugipedia.com/wiki/Number_70:_Malevolent_Sin) | Insect | [Digital Bug Corebage](https://yugipedia.com/wiki/Digital_Bug_Corebage) | Can be used to summon [Digital Bug Rhinosebus](https://yugipedia.com/wiki/Digital_Bug_Rhinosebus) |
 | 2 Level 4 monsters | [Number 106: Giant Hand](https://yugipedia.com/wiki/Number_106:_Giant_Hand) | Rock | [Number C106: Giant Red Hand](https://yugipedia.com/wiki/Number_C106:_Giant_Red_Hand) | |
+</details>
