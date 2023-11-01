@@ -275,6 +275,7 @@ Several changes were made to the list in order to reach a more friendly environm
 | Sky Striker | Spell | Sky Striker Mecha Modules - Multirole | Unlimited | Forbidden |
 | Sky Striker | Spell | Sky Striker Mobilize - Engage! | Semi-Limited | Forbidden |
 | Speedroid | Monster/Synchro | Hi-Speedroid Kitedrake | Unlimited | Forbidden |
+| Snake-Eye | Spell | Original Sinful Spoils - Snake-Eye | Unlimited | Forbidden |
 | Spright | Monster/Effect | Spright Blue | Unlimited | Limited |
 | Spright | Monster/Effect | Spright Jet | Unlimited | Limited |
 | Spright | Monster/Xyz | Gigantic Spright | Unlimited | Forbidden |
